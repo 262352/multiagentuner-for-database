@@ -1,0 +1,36 @@
+# System & IDE
+.anaconda/
+.cache/
+.claude/
+.conda/
+.copilot/
+.dotnet/
+.vscode-server/
+.ssh/
+.bash_history
+.bashrc
+.profile
+.claude.json
+.gitconfig
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# Python
+*.egg-info/
+dist/
+*.pyo
+.ipynb_checkpoints/
+
+# Benchbase build artifacts
+KGTuner/benchbase/target/
+KGTuner/benchbase/benchbase-mysql.tgz
+KGTuner/benchbase/benchbase-mysql.zip
+KGTuner/benchbase/archive-tmp/
+
+# Temp
+tmp/
+temp/
+*.log
+*.pid
