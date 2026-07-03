@@ -1,0 +1,61 @@
+[INFO ] 2026-06-23 06:56:58,414 [main]  com.oltpbenchmark.DBWorkload main - ======================================================================
+
+Benchmark:                       YCSB {com.oltpbenchmark.benchmarks.ycsb.YCSBBenchmark}
+Configuration:                   config/mysql/sample_ycsb_config.xml
+Type:                            MYSQL
+Driver:                          com.mysql.cj.jdbc.Driver
+URL:                             jdbc:mysql://localhost:3306/benchbase?rewriteBatchedStatements=true&allowPublicKeyRetrieval=True&sslMode=DISABLED
+Isolation:                       TRANSACTION_SERIALIZABLE
+Batch Size:                      128
+DDL Path:                        null
+Loader Threads:                  48
+Session Setup File:              null
+Scale Factor:                    1.0
+Terminals:                       1
+New Connection Per Txn:          false
+Reconnect on Connection Failure: true
+
+[INFO ] 2026-06-23 06:56:58,415 [main]  com.oltpbenchmark.DBWorkload main - ======================================================================
+[INFO ] 2026-06-23 06:56:58,701 [main]  com.oltpbenchmark.DBWorkload runWorkload - Creating 1 virtual terminals...
+[INFO ] 2026-06-23 06:56:58,721 [main]  com.oltpbenchmark.DBWorkload runWorkload - Launching the YCSB Benchmark with 1 Phase...
+[INFO ] 2026-06-23 06:56:58,724 [main]  com.oltpbenchmark.ThreadBench runRateLimitedMultiPhase - [0;1mPHASE START[0;0m :: [Workload=YCSB] [Serial=false] [Time=30] [WarmupTime=0] [Rate=10000.0] [Arrival=REGULAR] [Ratios=[50.0, 5.0, 15.0, 10.0, 10.0, 10.0]] [ActiveWorkers=1]
+[INFO ] 2026-06-23 06:56:58,727 [main]  com.oltpbenchmark.ThreadBench runRateLimitedMultiPhase - [0;1mMEASURE[0;0m :: Warmup complete, starting measurements.
+[INFO ] 2026-06-23 06:57:28,730 [main]  com.oltpbenchmark.ThreadBench runRateLimitedMultiPhase - [0;1mTERMINATE[0;0m :: Waiting for all terminals to finish ..
+[INFO ] 2026-06-23 06:57:29,281 [Thread-1]  com.oltpbenchmark.ThreadBench run - Starting WatchDogThread
+[INFO ] 2026-06-23 06:57:29,285 [main]  com.oltpbenchmark.DBWorkload runWorkload - ======================================================================
+[INFO ] 2026-06-23 06:57:29,285 [main]  com.oltpbenchmark.DBWorkload runWorkload - Rate limited reqs/s: Results(state=EXIT, nanoSeconds=30000067999, measuredRequests=1508) = 50.266552730822696 requests/sec (throughput), 50.29988598860175 requests/sec (goodput)
+[INFO ] 2026-06-23 06:57:29,321 [main]  com.oltpbenchmark.DBWorkload writeOutputs - Output Raw data into file: ycsb_2026-06-23_06-57-29.raw.csv
+[INFO ] 2026-06-23 06:57:29,371 [main]  com.oltpbenchmark.DBWorkload writeOutputs - Output samples into file: ycsb_2026-06-23_06-57-29.samples.csv
+[INFO ] 2026-06-23 06:57:29,379 [main]  com.oltpbenchmark.DBWorkload writeOutputs - Output summary data into file: ycsb_2026-06-23_06-57-29.summary.json
+[INFO ] 2026-06-23 06:57:29,390 [main]  com.oltpbenchmark.DBWorkload writeOutputs - Output DBMS parameters into file: ycsb_2026-06-23_06-57-29.params.json
+[INFO ] 2026-06-23 06:57:29,403 [main]  com.oltpbenchmark.DBWorkload writeOutputs - Output DBMS metrics into file: ycsb_2026-06-23_06-57-29.metrics.json
+[INFO ] 2026-06-23 06:57:29,408 [main]  com.oltpbenchmark.DBWorkload writeOutputs - Output benchmark config into file: ycsb_2026-06-23_06-57-29.config.xml
+[INFO ] 2026-06-23 06:57:29,442 [main]  com.oltpbenchmark.DBWorkload writeOutputs - Output results into file: ycsb_2026-06-23_06-57-29.results.csv with window size 5
+[INFO ] 2026-06-23 06:57:29,456 [main]  com.oltpbenchmark.DBWorkload writeHistograms - ======================================================================
+[INFO ] 2026-06-23 06:57:29,457 [main]  com.oltpbenchmark.DBWorkload writeHistograms - Workload Histograms:
+
+[0;1mCompleted Transactions:[0;0m
+com.oltpbenchmark.benchmarks.ycsb.procedures.ReadRecord/01                       [ 750] ********************************************************************************
+com.oltpbenchmark.benchmarks.ycsb.procedures.InsertRecord/02                     [  83] ********
+com.oltpbenchmark.benchmarks.ycsb.procedures.ScanRecord/03                       [ 220] ***********************
+com.oltpbenchmark.benchmarks.ycsb.procedures.UpdateRecord/04                     [ 169] ******************
+com.oltpbenchmark.benchmarks.ycsb.procedures.DeleteRecord/05                     [ 130] *************
+com.oltpbenchmark.benchmarks.ycsb.procedures.ReadModifyWriteRecord/06            [ 157] ****************
+
+[0;1mAborted Transactions:[0;0m
+<EMPTY>
+
+[0;1mRejected Transactions (Server Retry):[0;0m
+<EMPTY>
+
+[0;1mRejected Transactions (Retry Different):[0;0m
+<EMPTY>
+
+[0;1mUnexpected SQL Errors:[0;0m
+<EMPTY>
+
+[0;1mUnknown Status Transactions:[0;0m
+<EMPTY>
+
+
+[INFO ] 2026-06-23 06:57:29,457 [main]  com.oltpbenchmark.DBWorkload writeHistograms - ======================================================================

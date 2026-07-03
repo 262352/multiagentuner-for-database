@@ -1,0 +1,700 @@
+{
+  "nodes": {
+    "tablespace_definition_cache": {
+      "description": "The 'tablespace_definition_cache' knob in MySQL can be set to a specific value that determines the number of tablespace definitions that can be stored in the definition cache, with the default value being 256, but it can be increased if you have a large number of tablespaces.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "256"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_purge_rseg_truncate_frequency": {
+      "description": "The 'innodb_purge_rseg_truncate_frequency' knob in MySQL can be set to a value between 1 and 128, where a higher value means the system will more frequently attempt to truncate the undo log, which can help to reclaim disk space more quickly.",
+      "min_value": "1",
+      "max_value": "128",
+      "suggested_values": [
+        "128"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "open_files_limit": {
+      "description": "To set the value for 'open_files_limit' in MySQL, you should first check the current limit by running 'show variables like 'open_files_limit';' in MySQL, then adjust the value in your MySQL configuration file (my.cnf or my.ini) under the [mysqld] section, e.g., 'open_files_limit=5000', and finally restart the MySQL server for changes to take effect.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "5000"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_doublewrite": {
+      "description": "The 'innodb_doublewrite' knob in MySQL can be set to 1 (enabled) or 0 (disabled), with the default being 1, enabling the doublewrite buffer, which adds a layer of safety in case of a crash or power loss during a write, but may slightly decrease performance.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "1",
+        "0"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_buffer_pool_size": {
+      "description": "Set the 'innodb_buffer_pool_size' in MySQL to about 70-80% of your system's physical memory when the server uses only InnoDB tables, as it is the most crucial InnoDB performance tuning setting.",
+      "min_value": "43.4 GB",
+      "max_value": "49.6 GB",
+      "suggested_values": [
+        "43.6 GB",
+        "49.6 GB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "binlog_group_commit_sync_no_delay_count": {
+      "description": "The 'binlog_group_commit_sync_no_delay_count' knob in MySQL can be set to a specific number to control the number of transactions that can be committed without delay; for instance, setting it to 10,000 means that up to 10,000 transactions can be committed without any delay.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "10000"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "net_write_timeout": {
+      "description": "The 'net_write_timeout' in MySQL is the amount of time the server waits for a block to be written to a connection before it times out, and it should be set based on your specific needs, but the default value is 60 seconds, and increasing this value may help if you're experiencing issues with large data transfers timing out.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "60 s"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_max_dirty_pages_pct": {
+      "description": "Set the value of 'innodb_max_dirty_pages_pct' in MySQL to a percentage (0-100) to specify the maximum amount of InnoDB buffer pool that can contain dirty pages; for instance, setting it to 90 means 90% of the buffer pool can be dirty pages before InnoDB starts to flush them.",
+      "min_value": "0",
+      "max_value": "100",
+      "suggested_values": [
+        "90"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "relay_log_space_limit": {
+      "description": "The 'relay_log_space_limit' in MySQL is set to control the maximum space that relay logs can occupy on a disk, and it's recommended to set it to a value that is a bit less than the total disk space, for example, if you have a 100GB disk, you might set it to 80GB, to ensure there is always some free space available.",
+      "min_value": null,
+      "max_value": "884 GB",
+      "suggested_values": [
+        "80 GB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_flush_sync": {
+      "description": "The 'innodb_flush_sync' knob in MySQL can be set to ON or OFF, where ON enables flushing of dirty pages from the buffer pool during each commit operation, while OFF disables this, potentially improving performance but at the risk of losing about one second of transactions in a crash.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "ON",
+        "OFF"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "general_log": {
+      "description": "The 'general_log' knob in MySQL is a boolean type, so it can be set to either 0 (OFF) or 1 (ON), with the default being 0; turning it ON enables the general query log, which logs every query received from a client, not just those that fail.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "1",
+        "0"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "key_cache_block_size": {
+      "description": "The 'key_cache_block_size' in MySQL should be set to a value that is a multiple of the file system I/O block size, typically 1024 to 16384 bytes, with the default being 1024.",
+      "min_value": "1024",
+      "max_value": "16384",
+      "suggested_values": [
+        "1024",
+        "2048",
+        "4096",
+        "8192",
+        "16384"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_log_spin_cpu_pct_hwm": {
+      "description": "The 'innodb_log_spin_cpu_pct_hwm' knob in MySQL is used to set the high-water mark for CPU usage, beyond which spinning will be paused; it can be set to a value between 0 to 100, with the default being 50, meaning if CPU usage exceeds 50%, spinning will be paused to reduce CPU load.",
+      "min_value": "0",
+      "max_value": "100",
+      "suggested_values": [
+        "50"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "sort_buffer_size": {
+      "description": "The 'sort_buffer_size' in MySQL is a per-session buffer that is allocated when sorting rows for ORDER BY and GROUP BY statements, and its value can be set between the minimum of 32KB and the maximum of 4GB, but a good starting point could be 256KB to 1MB, and then adjust based on your workload and performance.",
+      "min_value": "32 KB",
+      "max_value": "4 GB",
+      "suggested_values": [
+        "256 KB",
+        "1 MB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "max_heap_table_size": {
+      "description": "The 'max_heap_table_size' in MySQL can be set by determining the maximum size for internal in-memory temporary tables, with the default value being 16MB, but it can be increased if your queries demand more memory, keeping in mind that setting it too high can lead to out of memory errors.",
+      "min_value": "16 MB",
+      "max_value": null,
+      "suggested_values": [
+        "16 MB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_dedicated_server": {
+      "description": "Set the value of 'innodb_dedicated_server' to 'ON' if MySQL is the only substantial service on your machine and MySQL can use all or nearly all available memory, otherwise, leave it as 'OFF'.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "ON"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "thread_cache_size": {
+      "description": "Set the 'thread_cache_size' in MySQL based on your server's max connections, typically around 10% of max connections, but not more than 100, as it determines how many thread descriptors the server should cache for reuse.",
+      "min_value": null,
+      "max_value": "100",
+      "suggested_values": [
+        "100"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "rpl_read_size": {
+      "description": "The 'rpl_read_size' knob in MySQL is used to control the amount of data to read from the binary log for replication, and it can be set to any value between 1 and 4294967295, but it's typically recommended to set it to a value that matches the size of your OS disk I/O, such as 8192.",
+      "min_value": "1",
+      "max_value": "4294967295",
+      "suggested_values": [
+        "8192"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "tmp_table_size": {
+      "description": "The 'tmp_table_size' knob in MySQL should be set based on the size of your temporary tables, typically starting at 16M, but it can be increased if you have complex queries that create large temporary tables, but it should not exceed the maximum heap table size, which is typically set at 16M to 32M.",
+      "min_value": "16 MB",
+      "max_value": "32 MB",
+      "suggested_values": [
+        "16 MB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "log_output": {
+      "description": "The 'log_output' knob in MySQL determines where the output from general query and slow query logs should be written, and it can be set to 'FILE', 'TABLE', or 'NONE', with 'FILE' being the default value.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "FILE",
+        "TABLE",
+        "NONE"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_log_file_size": {
+      "description": "Set the 'innodb_log_file_size' in MySQL to about 25% of the size of your buffer pool, but not larger than 4GB, to ensure optimal performance and efficiency.",
+      "min_value": null,
+      "max_value": "4 GB",
+      "suggested_values": [
+        "15.5 GB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "max_relay_log_size": {
+      "description": "The 'max_relay_log_size' knob in MySQL can be set by specifying a value in bytes, with the default value being 0, which means no limit; however, it's recommended to set a value that suits your system's capacity to avoid potential issues with disk space.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_log_wait_for_flush_spin_hwm": {
+      "description": "The 'innodb_log_wait_for_flush_spin_hwm' knob in MySQL is used to set the maximum spin delay, and it can be set to any value between 0 to 4294967295; however, the optimal value depends on your specific workload and hardware, so it's recommended to monitor your system's performance and adjust accordingly.",
+      "min_value": "0",
+      "max_value": "4294967295",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "binlog_group_commit_sync_delay": {
+      "description": "The 'binlog_group_commit_sync_delay' knob in MySQL can be set to delay the binary log group commit operation for a specified number of microseconds, typically ranging from 0 (no delay) to 1000000 (1 second), depending on the specific needs of your workload and system performance.",
+      "min_value": "0 ms",
+      "max_value": "1000000 ms",
+      "suggested_values": [
+        "0 ms"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "div_precision_increment": {
+      "description": "The 'div_precision_increment' knob in MySQL can be set to a value between 0 and 30, which determines the number of decimal places in the result of division operations; a higher value increases precision but may slow down calculations.",
+      "min_value": "0",
+      "max_value": "30",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_page_cleaners": {
+      "description": "Set the 'innodb_page_cleaners' value in MySQL to match the number of buffer pool instances, but not more than 64, which is the maximum value allowed.",
+      "min_value": null,
+      "max_value": "64",
+      "suggested_values": [
+        "8"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "range_optimizer_max_mem_size": {
+      "description": "The 'range_optimizer_max_mem_size' knob in MySQL can be set to limit the amount of memory used for the range optimizer, with the default value being 1536000 (1.5 MB) and it can be increased or decreased based on the system's memory capacity and performance requirements.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "stored_program_definition_cache": {
+      "description": "The 'stored_program_definition_cache' knob in MySQL determines the number of stored program definitions that the server should keep in the cache and its default value is 256; you can increase this value if you have a large number of stored programs and you want to minimize disk I/O, but be aware that the memory used by the cache will increase accordingly.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "256"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_log_files_in_group": {
+      "description": "The 'innodb_log_files_in_group' knob in MySQL should be set to 2, which is the default and recommended value, as increasing it can cause a delay in the startup time and doesn't provide any significant performance improvement.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "2"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "binlog_row_image": {
+      "description": "The 'binlog_row_image' knob in MySQL can be set to one of three values: 'full', 'minimal', or 'noblob', where 'full' logs all columns in both the before and after image, 'minimal' logs only the columns that were changed, and 'noblob' logs all columns except for un-changed BLOB or TEXT columns.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "full",
+        "minimal",
+        "noblob"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_stats_transient_sample_pages": {
+      "description": "The 'innodb_stats_transient_sample_pages' knob in MySQL determines the number of index pages to sample when estimating cardinality and other statistics for an indexed column, and you can set its value according to your specific needs, with the default value being 8, but be aware that larger values may increase the accuracy of statistics, but also increase the time taken for statistics estimation.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "8"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_read_ahead_threshold": {
+      "description": "The 'innodb_read_ahead_threshold' knob in MySQL can be set to a value between 0 and 64, which determines the number of pages that must be accessed sequentially before InnoDB initiates a read-ahead request, with a lower value triggering read-ahead more quickly.",
+      "min_value": "0",
+      "max_value": "64",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_online_alter_log_max_size": {
+      "description": "The 'innodb_online_alter_log_max_size' knob in MySQL can be set to control the maximum size of the temporary log files used during the InnoDB online DDL operations, and its default value is 128MB, but it can be increased if the operation requires more space.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "128 MB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_max_undo_log_size": {
+      "description": "The 'innodb_max_undo_log_size' in MySQL is set to control the maximum size of UNDO logs, and it's recommended to set it to a large value, such as 4GB, to avoid unnecessary resizing, but it should not exceed 50% of the total InnoDB redo log size.",
+      "min_value": null,
+      "max_value": "31 GB",
+      "suggested_values": [
+        "4 GB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "query_prealloc_size": {
+      "description": "The 'query_prealloc_size' knob in MySQL is used to specify the size in bytes for preallocation of memory to store queries; the default value is 8192, but if your queries are larger, you may need to increase this value to improve performance.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "8192",
+        "8192 B"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_change_buffer_max_size": {
+      "description": "The 'innodb_change_buffer_max_size' in MySQL can be set to a value between 0 and 50, representing the percentage of the InnoDB buffer pool size, with the default value being 25, and it can be adjusted based on the workload and performance of the database.",
+      "min_value": "0",
+      "max_value": "50",
+      "suggested_values": [
+        "25"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_doublewrite_files": {
+      "description": "The 'innodb_doublewrite_files' knob in MySQL can be set to a value between 1 and 127, which represents the number of doublewrite files that InnoDB uses, with a higher number potentially improving write performance but consuming more disk space.",
+      "min_value": "1",
+      "max_value": "127",
+      "suggested_values": [
+        "1",
+        "127"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_lru_scan_depth": {
+      "description": "The 'innodb_lru_scan_depth' knob in MySQL determines how many blocks to scan for each page made old, and its default value is 1024; however, if your workload is read-heavy, you may increase it to 2048 or 4096, but be cautious as higher values can cause a drop in performance due to increased CPU usage.",
+      "min_value": "1024",
+      "max_value": "4096",
+      "suggested_values": [
+        "2048",
+        "4096"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_thread_concurrency": {
+      "description": "Set the 'innodb_thread_concurrency' value in MySQL to 0 for unlimited concurrency, allowing the system to automatically adjust to the workload, or set it to a specific number based on the number of CPUs and disks if you want to limit the number of threads.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "0"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_purge_batch_size": {
+      "description": "The 'innodb_purge_batch_size' knob in MySQL can be set to a value between 1 and 5000, with the default being 300, and it determines the number of UNDO log pages that a purge operation will remove in one batch from the history list.",
+      "min_value": "1",
+      "max_value": "5000",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_adaptive_max_sleep_delay": {
+      "description": "The 'innodb_adaptive_max_sleep_delay' knob in MySQL can be set to a value which determines the maximum delay between write requests in microseconds, with the default value being 150000. The value can be increased to reduce the system load or decreased to improve the response time, but it should not be set to less than 10000 to avoid excessive spinning.",
+      "min_value": "10 ms",
+      "max_value": "150 ms",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "host_cache_size": {
+      "description": "The 'host_cache_size' knob in MySQL should be set based on the number of distinct client hosts that make connections to the server, with the default value being 128 and the maximum being 65536, but it should be increased if performance issues are noticed due to DNS lookups.",
+      "min_value": "128",
+      "max_value": "65536",
+      "suggested_values": [
+        "128",
+        "65536"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "join_buffer_size": {
+      "description": "The 'join_buffer_size' in MySQL should be set based on the size of the tables you are joining; a larger size allows for faster performance but uses more memory, so a common starting point is 128KB and you can increase it incrementally while monitoring performance and memory usage.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "128 KB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "table_open_cache": {
+      "description": "Set the value for 'table_open_cache' in MySQL based on the number of tables your server will be using simultaneously, typically starting with a value around 2000 and increasing it if you see a high rate of table cache misses, but be cautious as setting it too high can consume a lot of memory.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "2000"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_compression_failure_threshold_pct": {
+      "description": "The 'innodb_compression_failure_threshold_pct' knob in MySQL is set as a percentage, typically between 5 and 50, which determines the threshold for compression failures, after which the InnoDB engine will stop attempting to compress and will store the page uncompressed.",
+      "min_value": "5",
+      "max_value": "50",
+      "suggested_values": [
+        "5",
+        "50"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "slave_allow_batching": {
+      "description": "The 'slave_allow_batching' knob in MySQL can be set to 1 to enable or 0 to disable the batching of transactions on the slave, where enabling can improve the performance of the replication process, but it should be used with caution as it can cause data loss if the slave server crashes.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "1",
+        "0"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_log_write_ahead_size": {
+      "description": "The 'innodb_log_write_ahead_size' in MySQL should be set to the size of the operating system's disk sector size, which is typically 512 bytes to 4KB, but it can be increased up to 32KB if the workload is write-intensive and the storage system can handle larger write requests efficiently.",
+      "min_value": "512 bytes",
+      "max_value": "32 KB",
+      "suggested_values": [
+        "512 bytes",
+        "4 KB",
+        "32 KB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_buffer_pool_dump_pct": {
+      "description": "The 'innodb_buffer_pool_dump_pct' knob in MySQL is set as a percentage, ranging from 1 to 100, which specifies the percentage of the most recently used pages in each buffer pool to be dumped to a disk when the MySQL server is shut down.",
+      "min_value": "1",
+      "max_value": "100",
+      "suggested_values": [
+        "100"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "slave_parallel_type": {
+      "description": "The 'slave_parallel_type' knob in MySQL can be set to either 'DATABASE' or 'LOGICAL_CLOCK' where 'DATABASE' allows parallelism for transactions using different databases and 'LOGICAL_CLOCK' allows parallelism for any transaction as long as they are not dependent on each other.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "DATABASE",
+        "LOGICAL_CLOCK"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "max_user_connections": {
+      "description": "Set the 'max_user_connections' value in MySQL by determining the maximum number of simultaneous connections a single user may have, keeping in mind that the total number of connections should not exceed the 'max_connections' value, which defaults to 151.",
+      "min_value": null,
+      "max_value": "151",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_adaptive_hash_index_parts": {
+      "description": "The 'innodb_adaptive_hash_index_parts' knob in MySQL can be set to a value between 1 and 512, with the default being 8, to determine the number of partitions for the Adaptive Hash Index, which can be increased to improve concurrency on multi-core systems.",
+      "min_value": "1",
+      "max_value": "512",
+      "suggested_values": [
+        "8"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_random_read_ahead": {
+      "description": "The 'innodb_random_read_ahead' knob in MySQL can be set to either 0 or 1, where 0 disables the random read ahead feature and 1 enables it, which can help in workloads where data is read in a random order.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "0",
+        "1"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "rpl_stop_slave_timeout": {
+      "description": "The 'rpl_stop_slave_timeout' in MySQL is set to specify the number of seconds that the slave thread waits for the master to become available during network outages, with the default value being 31536000 seconds (1 year), and it can be adjusted based on the specific needs of your database environment.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "31536000 s"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_compression_pad_pct_max": {
+      "description": "The 'innodb_compression_pad_pct_max' knob in MySQL can be set to a value between 0 to 50, which represents the percentage of additional space on a page to be reserved for further insertions, with a higher value potentially improving compression rates but at the cost of increased storage usage.",
+      "min_value": "0",
+      "max_value": "50",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "temptable_max_ram": {
+      "description": "The 'temptable_max_ram' knob in MySQL determines the maximum amount of RAM that can be used by internal temporary tables. The value should be set according to the available system memory, but it's recommended not to exceed 20% of the total RAM to avoid system instability.",
+      "min_value": null,
+      "max_value": "12.4 GB",
+      "suggested_values": [
+        "12.4 GB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_disable_sort_file_cache": {
+      "description": "The 'innodb_disable_sort_file_cache' is a Boolean value that controls whether to disable the operating system's file system cache for sorted data files. You can set it to 0 to enable the cache (default) or 1 to disable the cache, depending on your system's performance and requirements.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "0",
+        "1"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_log_spin_cpu_abs_lwm": {
+      "description": "The 'innodb_log_spin_cpu_abs_lwm' knob in MySQL is used to set the lower limit for CPU usage, and its value can be adjusted according to the specific CPU usage of your system, but it generally ranges from 0 to 100, with the default value being 80.",
+      "min_value": "0",
+      "max_value": "100",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_buffer_pool_chunk_size": {
+      "description": "The 'innodb_buffer_pool_chunk_size' in MySQL should be set to a value that is a multiple of 'innodb_page_size' (default is 16KB), and it should be equal to or less than the 'innodb_buffer_pool_size' (default is 128MB), with the recommended value being 1/64th of the 'innodb_buffer_pool_size'.",
+      "min_value": null,
+      "max_value": "128 MB",
+      "suggested_values": [
+        "2 MB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_autoextend_increment": {
+      "description": "The 'innodb_autoextend_increment' knob in MySQL can be set to control the increment size (in MB) for extending the size of an InnoDB shared tablespace file when it becomes full, with the default value being 8MB, but it can be increased if you're dealing with larger databases to improve performance.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "8 MB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_ft_total_cache_size": {
+      "description": "The 'innodb_ft_total_cache_size' knob in MySQL is used to set the total memory allocated for the InnoDB full-text search index cache, and it's recommended to set this value to about half of the system memory, but not more than 800MB, to ensure optimal performance.",
+      "min_value": null,
+      "max_value": "800 MB",
+      "suggested_values": [
+        "800 MB"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_max_dirty_pages_pct_lwm": {
+      "description": "The 'innodb_max_dirty_pages_pct_lwm' in MySQL is set as a percentage, typically between 0 and 100, which represents the percentage of the total InnoDB buffer pool size at which point the system starts to flush dirty pages in the background to prevent the total dirty page percentage from exceeding 'innodb_max_dirty_pages_pct'.",
+      "min_value": "0",
+      "max_value": "100",
+      "suggested_values": [
+        "100"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_change_buffering": {
+      "description": "The 'innodb_change_buffering' knob in MySQL can be set to one of seven options: none, inserts, deletes, changes, purges, all, or its default value which is 'all', and it controls the extent of change buffering that InnoDB performs, with 'all' enabling buffering of all types of operations and 'none' disabling the buffering.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [
+        "all",
+        "none",
+        "inserts",
+        "deletes",
+        "changes",
+        "purges"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_doublewrite_pages": {
+      "description": "The 'innodb_doublewrite_pages' knob in MySQL is not meant to be manually set by users, as it is automatically managed by the system to control the number of pages to be written into the doublewrite buffer, hence no specific value setting is recommended.",
+      "min_value": null,
+      "max_value": null,
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_concurrency_tickets": {
+      "description": "The 'innodb_concurrency_tickets' in MySQL can be set to a higher value like 5000 if there are many fast queries, but for a workload with long queries, a lower value like 100 may be more suitable to allow them to enter more frequently.",
+      "min_value": "100",
+      "max_value": "5000",
+      "suggested_values": [
+        "5000",
+        "100"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_doublewrite_batch_size": {
+      "description": "The 'innodb_doublewrite_batch_size' in MySQL is set to 127 by default, but it can be increased to improve write performance, especially on systems with high I/O capacity; however, it should not exceed the total number of pages that can fit into the doublewrite buffer, which is 1200 by default.",
+      "min_value": null,
+      "max_value": "1200",
+      "suggested_values": [
+        "127"
+      ],
+      "cpu": 8,
+      "ram": 62
+    },
+    "innodb_spin_wait_delay": {
+      "description": "The 'innodb_spin_wait_delay' knob in MySQL can be set to a value between 0 and 1 million, with the default being 6; increasing this value can reduce CPU usage, but may also increase response time, so it should be adjusted carefully based on system performance.",
+      "min_value": "0",
+      "max_value": "1,000,000",
+      "suggested_values": [],
+      "cpu": 8,
+      "ram": 62
+    }
+  },
+  "edges": [
+    [
+      "innodb_change_buffer_max_size",
+      "innodb_buffer_pool_size",
+      {
+        "type": "dependency"
+      }
+    ],
+    [
+      "innodb_buffer_pool_chunk_size",
+      "innodb_buffer_pool_size",
+      {
+        "type": "dependency"
+      }
+    ],
+    [
+      "innodb_max_dirty_pages_pct_lwm",
+      "innodb_max_dirty_pages_pct",
+      {
+        "type": "dependency"
+      }
+    ],
+    [
+      "innodb_max_dirty_pages_pct_lwm",
+      "innodb_buffer_pool_size",
+      {
+        "type": "dependency"
+      }
+    ]
+  ]
+}

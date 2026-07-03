@@ -1,0 +1,16 @@
+[
+  {
+    "iteration": 1,
+    "tps": 0.0,
+    "best_tps": 0.0,
+    "speedup": 0,
+    "n_knobs": 22
+  },
+  {
+    "iteration": 2,
+    "tps": 0.0,
+    "best_tps": 0.0,
+    "speedup": 0,
+    "n_knobs": 19
+  }
+]

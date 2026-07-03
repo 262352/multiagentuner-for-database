@@ -1,0 +1,5228 @@
+{
+  "knobs": [
+    {
+      "name": "activate_all_roles_on_login",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "activate_all_roles_on_login"
+    },
+    {
+      "name": "admin_address",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_address"
+    },
+    {
+      "name": "admin_port",
+      "type": "continuous",
+      "default": 33062.0,
+      "min": 0.0,
+      "max": 65535.0,
+      "description": "admin_port"
+    },
+    {
+      "name": "admin_ssl_ca",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_ssl_ca"
+    },
+    {
+      "name": "admin_ssl_capath",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_ssl_capath"
+    },
+    {
+      "name": "admin_ssl_cert",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_ssl_cert"
+    },
+    {
+      "name": "admin_ssl_cipher",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_ssl_cipher"
+    },
+    {
+      "name": "admin_ssl_crl",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_ssl_crl"
+    },
+    {
+      "name": "admin_ssl_crlpath",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_ssl_crlpath"
+    },
+    {
+      "name": "admin_ssl_key",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_ssl_key"
+    },
+    {
+      "name": "admin_tls_ciphersuites",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_tls_ciphersuites"
+    },
+    {
+      "name": "admin_tls_version",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "admin_tls_version"
+    },
+    {
+      "name": "authentication_policy",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "authentication_policy"
+    },
+    {
+      "name": "auto_generate_certs",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "auto_generate_certs"
+    },
+    {
+      "name": "auto_increment_increment",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 65535.0,
+      "description": "auto_increment_increment"
+    },
+    {
+      "name": "auto_increment_offset",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 65535.0,
+      "description": "auto_increment_offset"
+    },
+    {
+      "name": "autocommit",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "autocommit"
+    },
+    {
+      "name": "automatic_sp_privileges",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "automatic_sp_privileges"
+    },
+    {
+      "name": "avoid_temporal_upgrade",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "avoid_temporal_upgrade"
+    },
+    {
+      "name": "back_log",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 65535.0,
+      "description": "back_log"
+    },
+    {
+      "name": "basedir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "basedir"
+    },
+    {
+      "name": "big_tables",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "big_tables"
+    },
+    {
+      "name": "bind_address",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "bind_address"
+    },
+    {
+      "name": "binlog_cache_size",
+      "type": "continuous",
+      "default": 32768.0,
+      "min": 4096.0,
+      "max": 1.8446744073709548e+19,
+      "description": "binlog_cache_size"
+    },
+    {
+      "name": "binlog_checksum",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "binlog_checksum"
+    },
+    {
+      "name": "binlog_direct_non_transactional_updates",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_direct_non_transactional_updates"
+    },
+    {
+      "name": "binlog_encryption",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_encryption"
+    },
+    {
+      "name": "binlog_error_action",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "binlog_error_action"
+    },
+    {
+      "name": "binlog_expire_logs_auto_purge",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_expire_logs_auto_purge"
+    },
+    {
+      "name": "binlog_expire_logs_seconds",
+      "type": "continuous",
+      "default": 2592000.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "binlog_expire_logs_seconds"
+    },
+    {
+      "name": "binlog_format",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "binlog_format"
+    },
+    {
+      "name": "binlog_group_commit_sync_delay",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1000000.0,
+      "description": "binlog_group_commit_sync_delay"
+    },
+    {
+      "name": "binlog_group_commit_sync_no_delay_count",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "description": "binlog_group_commit_sync_no_delay_count"
+    },
+    {
+      "name": "binlog_gtid_simple_recovery",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_gtid_simple_recovery"
+    },
+    {
+      "name": "binlog_max_flush_queue_time",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 100000.0,
+      "description": "binlog_max_flush_queue_time"
+    },
+    {
+      "name": "binlog_order_commits",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_order_commits"
+    },
+    {
+      "name": "binlog_rotate_encryption_master_key_at_startup",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_rotate_encryption_master_key_at_startup"
+    },
+    {
+      "name": "binlog_row_event_max_size",
+      "type": "continuous",
+      "default": 256.0,
+      "min": 256.0,
+      "max": 1.8446744073709552e+19,
+      "description": "binlog_row_event_max_size"
+    },
+    {
+      "name": "binlog_row_image",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "binlog_row_image"
+    },
+    {
+      "name": "binlog_row_metadata",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "binlog_row_metadata"
+    },
+    {
+      "name": "binlog_row_value_options",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "binlog_row_value_options"
+    },
+    {
+      "name": "binlog_rows_query_log_events",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_rows_query_log_events"
+    },
+    {
+      "name": "binlog_stmt_cache_size",
+      "type": "continuous",
+      "default": 32768.0,
+      "min": 4096.0,
+      "max": 1.8446744073709548e+19,
+      "description": "binlog_stmt_cache_size"
+    },
+    {
+      "name": "binlog_transaction_compression",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "binlog_transaction_compression"
+    },
+    {
+      "name": "binlog_transaction_compression_level_zstd",
+      "type": "continuous",
+      "default": 3.0,
+      "min": 1.0,
+      "max": 22.0,
+      "description": "binlog_transaction_compression_level_zstd"
+    },
+    {
+      "name": "binlog_transaction_dependency_history_size",
+      "type": "continuous",
+      "default": 25000.0,
+      "min": 1.0,
+      "max": 1000000.0,
+      "description": "binlog_transaction_dependency_history_size"
+    },
+    {
+      "name": "binlog_transaction_dependency_tracking",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "binlog_transaction_dependency_tracking"
+    },
+    {
+      "name": "block_encryption_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "block_encryption_mode"
+    },
+    {
+      "name": "bulk_insert_buffer_size",
+      "type": "continuous",
+      "default": 8388608.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "bulk_insert_buffer_size"
+    },
+    {
+      "name": "caching_sha2_password_auto_generate_rsa_keys",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "caching_sha2_password_auto_generate_rsa_keys"
+    },
+    {
+      "name": "caching_sha2_password_digest_rounds",
+      "type": "continuous",
+      "default": 5000.0,
+      "min": 5000.0,
+      "max": 4095000.0,
+      "description": "caching_sha2_password_digest_rounds"
+    },
+    {
+      "name": "caching_sha2_password_private_key_path",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "caching_sha2_password_private_key_path"
+    },
+    {
+      "name": "caching_sha2_password_public_key_path",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "caching_sha2_password_public_key_path"
+    },
+    {
+      "name": "character_set_client",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_set_client"
+    },
+    {
+      "name": "character_set_connection",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_set_connection"
+    },
+    {
+      "name": "character_set_database",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_set_database"
+    },
+    {
+      "name": "character_set_filesystem",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_set_filesystem"
+    },
+    {
+      "name": "character_set_results",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_set_results"
+    },
+    {
+      "name": "character_set_server",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_set_server"
+    },
+    {
+      "name": "character_set_system",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_set_system"
+    },
+    {
+      "name": "character_sets_dir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "character_sets_dir"
+    },
+    {
+      "name": "check_proxy_users",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "check_proxy_users"
+    },
+    {
+      "name": "collation_connection",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "collation_connection"
+    },
+    {
+      "name": "collation_database",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "collation_database"
+    },
+    {
+      "name": "collation_server",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "collation_server"
+    },
+    {
+      "name": "completion_type",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "completion_type"
+    },
+    {
+      "name": "concurrent_insert",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "concurrent_insert"
+    },
+    {
+      "name": "connect_timeout",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 2.0,
+      "max": 31536000.0,
+      "description": "connect_timeout"
+    },
+    {
+      "name": "connection_memory_chunk_size",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 536870912.0,
+      "description": "connection_memory_chunk_size"
+    },
+    {
+      "name": "connection_memory_limit",
+      "type": "continuous",
+      "default": 1.8446744073709552e+19,
+      "min": 2097152.0,
+      "max": 1.8446744073709552e+19,
+      "description": "connection_memory_limit"
+    },
+    {
+      "name": "core_file",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "core_file"
+    },
+    {
+      "name": "create_admin_listener_thread",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "create_admin_listener_thread"
+    },
+    {
+      "name": "cte_max_recursion_depth",
+      "type": "continuous",
+      "default": 1000.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "cte_max_recursion_depth"
+    },
+    {
+      "name": "datadir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "datadir"
+    },
+    {
+      "name": "default_authentication_plugin",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "default_authentication_plugin"
+    },
+    {
+      "name": "default_collation_for_utf8mb4",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "default_collation_for_utf8mb4"
+    },
+    {
+      "name": "default_password_lifetime",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 65535.0,
+      "description": "default_password_lifetime"
+    },
+    {
+      "name": "default_storage_engine",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "default_storage_engine"
+    },
+    {
+      "name": "default_table_encryption",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "default_table_encryption"
+    },
+    {
+      "name": "default_tmp_storage_engine",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "default_tmp_storage_engine"
+    },
+    {
+      "name": "default_week_format",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 7.0,
+      "description": "default_week_format"
+    },
+    {
+      "name": "delay_key_write",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "delay_key_write"
+    },
+    {
+      "name": "delayed_insert_limit",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "delayed_insert_limit"
+    },
+    {
+      "name": "delayed_insert_timeout",
+      "type": "continuous",
+      "default": 300.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "delayed_insert_timeout"
+    },
+    {
+      "name": "delayed_queue_size",
+      "type": "continuous",
+      "default": 1000.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "delayed_queue_size"
+    },
+    {
+      "name": "disabled_storage_engines",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "disabled_storage_engines"
+    },
+    {
+      "name": "disconnect_on_expired_password",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "disconnect_on_expired_password"
+    },
+    {
+      "name": "div_precision_increment",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 0.0,
+      "max": 30.0,
+      "description": "div_precision_increment"
+    },
+    {
+      "name": "end_markers_in_json",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "end_markers_in_json"
+    },
+    {
+      "name": "enforce_gtid_consistency",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "enforce_gtid_consistency"
+    },
+    {
+      "name": "eq_range_index_dive_limit",
+      "type": "continuous",
+      "default": 200.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "eq_range_index_dive_limit"
+    },
+    {
+      "name": "error_count",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "error_count"
+    },
+    {
+      "name": "event_scheduler",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "event_scheduler"
+    },
+    {
+      "name": "expire_logs_days",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 99.0,
+      "description": "expire_logs_days"
+    },
+    {
+      "name": "explicit_defaults_for_timestamp",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "explicit_defaults_for_timestamp"
+    },
+    {
+      "name": "external_user",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "external_user"
+    },
+    {
+      "name": "flush",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "flush"
+    },
+    {
+      "name": "flush_time",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 31536000.0,
+      "description": "flush_time"
+    },
+    {
+      "name": "foreign_key_checks",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "foreign_key_checks"
+    },
+    {
+      "name": "ft_boolean_syntax",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ft_boolean_syntax"
+    },
+    {
+      "name": "ft_max_word_len",
+      "type": "continuous",
+      "default": 84.0,
+      "min": 10.0,
+      "max": 84.0,
+      "description": "ft_max_word_len"
+    },
+    {
+      "name": "ft_min_word_len",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 84.0,
+      "description": "ft_min_word_len"
+    },
+    {
+      "name": "ft_query_expansion_limit",
+      "type": "continuous",
+      "default": 20.0,
+      "min": 0.0,
+      "max": 1000.0,
+      "description": "ft_query_expansion_limit"
+    },
+    {
+      "name": "ft_stopword_file",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ft_stopword_file"
+    },
+    {
+      "name": "general_log",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "general_log"
+    },
+    {
+      "name": "general_log_file",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "general_log_file"
+    },
+    {
+      "name": "generated_random_password_length",
+      "type": "continuous",
+      "default": 20.0,
+      "min": 5.0,
+      "max": 255.0,
+      "description": "generated_random_password_length"
+    },
+    {
+      "name": "global_connection_memory_limit",
+      "type": "continuous",
+      "default": 1.8446744073709552e+19,
+      "min": 16777216.0,
+      "max": 1.8446744073709552e+19,
+      "description": "global_connection_memory_limit"
+    },
+    {
+      "name": "global_connection_memory_tracking",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "global_connection_memory_tracking"
+    },
+    {
+      "name": "group_concat_max_len",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 4.0,
+      "max": 1.8446744073709552e+19,
+      "description": "group_concat_max_len"
+    },
+    {
+      "name": "group_replication_consistency",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "group_replication_consistency"
+    },
+    {
+      "name": "gtid_executed",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "gtid_executed"
+    },
+    {
+      "name": "gtid_executed_compression_period",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "gtid_executed_compression_period"
+    },
+    {
+      "name": "gtid_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "gtid_mode"
+    },
+    {
+      "name": "gtid_next",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "gtid_next"
+    },
+    {
+      "name": "gtid_owned",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "gtid_owned"
+    },
+    {
+      "name": "gtid_purged",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "gtid_purged"
+    },
+    {
+      "name": "have_compress",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_compress"
+    },
+    {
+      "name": "have_dynamic_loading",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_dynamic_loading"
+    },
+    {
+      "name": "have_geometry",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_geometry"
+    },
+    {
+      "name": "have_openssl",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_openssl"
+    },
+    {
+      "name": "have_profiling",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_profiling"
+    },
+    {
+      "name": "have_query_cache",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_query_cache"
+    },
+    {
+      "name": "have_rtree_keys",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_rtree_keys"
+    },
+    {
+      "name": "have_ssl",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_ssl"
+    },
+    {
+      "name": "have_statement_timeout",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "have_statement_timeout"
+    },
+    {
+      "name": "have_symlink",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "have_symlink"
+    },
+    {
+      "name": "histogram_generation_max_mem_size",
+      "type": "continuous",
+      "default": 20000000.0,
+      "min": 1000000.0,
+      "max": 1.8446744073709552e+19,
+      "description": "histogram_generation_max_mem_size"
+    },
+    {
+      "name": "host_cache_size",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 65536.0,
+      "description": "host_cache_size"
+    },
+    {
+      "name": "hostname",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "hostname"
+    },
+    {
+      "name": "identity",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "identity"
+    },
+    {
+      "name": "immediate_server_version",
+      "type": "continuous",
+      "default": 999999.0,
+      "min": 0.0,
+      "max": 999999.0,
+      "description": "immediate_server_version"
+    },
+    {
+      "name": "information_schema_stats_expiry",
+      "type": "continuous",
+      "default": 86400.0,
+      "min": 0.0,
+      "max": 31536000.0,
+      "description": "information_schema_stats_expiry"
+    },
+    {
+      "name": "init_connect",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "init_connect"
+    },
+    {
+      "name": "init_file",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "init_file"
+    },
+    {
+      "name": "init_replica",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "init_replica"
+    },
+    {
+      "name": "init_slave",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "init_slave"
+    },
+    {
+      "name": "innodb_adaptive_flushing",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_adaptive_flushing"
+    },
+    {
+      "name": "innodb_adaptive_flushing_lwm",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 70.0,
+      "description": "innodb_adaptive_flushing_lwm"
+    },
+    {
+      "name": "innodb_adaptive_hash_index",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_adaptive_hash_index"
+    },
+    {
+      "name": "innodb_adaptive_hash_index_parts",
+      "type": "continuous",
+      "default": 8.0,
+      "min": 1.0,
+      "max": 512.0,
+      "description": "innodb_adaptive_hash_index_parts"
+    },
+    {
+      "name": "innodb_adaptive_max_sleep_delay",
+      "type": "continuous",
+      "default": 150000.0,
+      "min": 0.0,
+      "max": 1000000.0,
+      "description": "innodb_adaptive_max_sleep_delay"
+    },
+    {
+      "name": "innodb_api_bk_commit_interval",
+      "type": "continuous",
+      "default": 5.0,
+      "min": 1.0,
+      "max": 1073741824.0,
+      "description": "innodb_api_bk_commit_interval"
+    },
+    {
+      "name": "innodb_api_disable_rowlock",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_api_disable_rowlock"
+    },
+    {
+      "name": "innodb_api_enable_binlog",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_api_enable_binlog"
+    },
+    {
+      "name": "innodb_api_enable_mdl",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_api_enable_mdl"
+    },
+    {
+      "name": "innodb_api_trx_level",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 3.0,
+      "description": "innodb_api_trx_level"
+    },
+    {
+      "name": "innodb_autoextend_increment",
+      "type": "continuous",
+      "default": 64.0,
+      "min": 1.0,
+      "max": 1000.0,
+      "description": "innodb_autoextend_increment"
+    },
+    {
+      "name": "innodb_autoinc_lock_mode",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 0.0,
+      "max": 2.0,
+      "description": "innodb_autoinc_lock_mode"
+    },
+    {
+      "name": "innodb_buffer_pool_chunk_size",
+      "type": "continuous",
+      "default": 134217728.0,
+      "min": 1048576.0,
+      "max": 1.4411518807585587e+17,
+      "description": "innodb_buffer_pool_chunk_size"
+    },
+    {
+      "name": "innodb_buffer_pool_dump_at_shutdown",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_buffer_pool_dump_at_shutdown"
+    },
+    {
+      "name": "innodb_buffer_pool_dump_now",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_buffer_pool_dump_now"
+    },
+    {
+      "name": "innodb_buffer_pool_dump_pct",
+      "type": "continuous",
+      "default": 25.0,
+      "min": 1.0,
+      "max": 100.0,
+      "description": "innodb_buffer_pool_dump_pct"
+    },
+    {
+      "name": "innodb_buffer_pool_filename",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_buffer_pool_filename"
+    },
+    {
+      "name": "innodb_buffer_pool_in_core_file",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_buffer_pool_in_core_file"
+    },
+    {
+      "name": "innodb_buffer_pool_instances",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 64.0,
+      "description": "innodb_buffer_pool_instances"
+    },
+    {
+      "name": "innodb_buffer_pool_load_abort",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_buffer_pool_load_abort"
+    },
+    {
+      "name": "innodb_buffer_pool_load_at_startup",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_buffer_pool_load_at_startup"
+    },
+    {
+      "name": "innodb_buffer_pool_load_now",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_buffer_pool_load_now"
+    },
+    {
+      "name": "innodb_buffer_pool_size",
+      "type": "continuous",
+      "default": 134217728.0,
+      "min": 5242880.0,
+      "max": 9.223372036854776e+18,
+      "description": "innodb_buffer_pool_size"
+    },
+    {
+      "name": "innodb_change_buffer_max_size",
+      "type": "continuous",
+      "default": 25.0,
+      "min": 0.0,
+      "max": 50.0,
+      "description": "innodb_change_buffer_max_size"
+    },
+    {
+      "name": "innodb_change_buffering",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_change_buffering"
+    },
+    {
+      "name": "innodb_checksum_algorithm",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_checksum_algorithm"
+    },
+    {
+      "name": "innodb_cmp_per_index_enabled",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_cmp_per_index_enabled"
+    },
+    {
+      "name": "innodb_commit_concurrency",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1000.0,
+      "description": "innodb_commit_concurrency"
+    },
+    {
+      "name": "innodb_compression_failure_threshold_pct",
+      "type": "continuous",
+      "default": 5.0,
+      "min": 0.0,
+      "max": 100.0,
+      "description": "innodb_compression_failure_threshold_pct"
+    },
+    {
+      "name": "innodb_compression_level",
+      "type": "continuous",
+      "default": 6.0,
+      "min": 0.0,
+      "max": 9.0,
+      "description": "innodb_compression_level"
+    },
+    {
+      "name": "innodb_compression_pad_pct_max",
+      "type": "continuous",
+      "default": 50.0,
+      "min": 0.0,
+      "max": 75.0,
+      "description": "innodb_compression_pad_pct_max"
+    },
+    {
+      "name": "innodb_concurrency_tickets",
+      "type": "continuous",
+      "default": 5000.0,
+      "min": 1.0,
+      "max": 4294967295.0,
+      "description": "innodb_concurrency_tickets"
+    },
+    {
+      "name": "innodb_data_file_path",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_data_file_path"
+    },
+    {
+      "name": "innodb_data_home_dir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_data_home_dir"
+    },
+    {
+      "name": "innodb_ddl_buffer_size",
+      "type": "continuous",
+      "default": 1048576.0,
+      "min": 65536.0,
+      "max": 4294967295.0,
+      "description": "innodb_ddl_buffer_size"
+    },
+    {
+      "name": "innodb_ddl_threads",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 64.0,
+      "description": "innodb_ddl_threads"
+    },
+    {
+      "name": "innodb_deadlock_detect",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_deadlock_detect"
+    },
+    {
+      "name": "innodb_dedicated_server",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_dedicated_server"
+    },
+    {
+      "name": "innodb_default_row_format",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_default_row_format"
+    },
+    {
+      "name": "innodb_directories",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_directories"
+    },
+    {
+      "name": "innodb_disable_sort_file_cache",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_disable_sort_file_cache"
+    },
+    {
+      "name": "innodb_doublewrite",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_doublewrite"
+    },
+    {
+      "name": "innodb_doublewrite_batch_size",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 256.0,
+      "description": "innodb_doublewrite_batch_size"
+    },
+    {
+      "name": "innodb_doublewrite_dir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_doublewrite_dir"
+    },
+    {
+      "name": "innodb_doublewrite_files",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 256.0,
+      "description": "innodb_doublewrite_files"
+    },
+    {
+      "name": "innodb_doublewrite_pages",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 512.0,
+      "description": "innodb_doublewrite_pages"
+    },
+    {
+      "name": "innodb_extend_and_initialize",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_extend_and_initialize"
+    },
+    {
+      "name": "innodb_fast_shutdown",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 0.0,
+      "max": 2.0,
+      "description": "innodb_fast_shutdown"
+    },
+    {
+      "name": "innodb_file_per_table",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_file_per_table"
+    },
+    {
+      "name": "innodb_fill_factor",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 10.0,
+      "max": 100.0,
+      "description": "innodb_fill_factor"
+    },
+    {
+      "name": "innodb_flush_log_at_timeout",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 0.0,
+      "max": 2700.0,
+      "description": "innodb_flush_log_at_timeout"
+    },
+    {
+      "name": "innodb_flush_log_at_trx_commit",
+      "type": "categorical",
+      "default": 1.0,
+      "min": 0.0,
+      "max": 2.0,
+      "description": "innodb_flush_log_at_trx_commit"
+    },
+    {
+      "name": "innodb_flush_method",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_flush_method"
+    },
+    {
+      "name": "innodb_flush_neighbors",
+      "type": "categorical",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 2.0,
+      "description": "innodb_flush_neighbors"
+    },
+    {
+      "name": "innodb_flush_sync",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_flush_sync"
+    },
+    {
+      "name": "innodb_flushing_avg_loops",
+      "type": "continuous",
+      "default": 30.0,
+      "min": 1.0,
+      "max": 1000.0,
+      "description": "innodb_flushing_avg_loops"
+    },
+    {
+      "name": "innodb_force_load_corrupted",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_force_load_corrupted"
+    },
+    {
+      "name": "innodb_force_recovery",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 6.0,
+      "description": "innodb_force_recovery"
+    },
+    {
+      "name": "innodb_fsync_threshold",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_fsync_threshold"
+    },
+    {
+      "name": "innodb_ft_aux_table",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_ft_aux_table"
+    },
+    {
+      "name": "innodb_ft_cache_size",
+      "type": "continuous",
+      "default": 8000000.0,
+      "min": 1600000.0,
+      "max": 80000000.0,
+      "description": "innodb_ft_cache_size"
+    },
+    {
+      "name": "innodb_ft_enable_diag_print",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_ft_enable_diag_print"
+    },
+    {
+      "name": "innodb_ft_enable_stopword",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_ft_enable_stopword"
+    },
+    {
+      "name": "innodb_ft_max_token_size",
+      "type": "continuous",
+      "default": 84.0,
+      "min": 10.0,
+      "max": 84.0,
+      "description": "innodb_ft_max_token_size"
+    },
+    {
+      "name": "innodb_ft_min_token_size",
+      "type": "continuous",
+      "default": 3.0,
+      "min": 0.0,
+      "max": 16.0,
+      "description": "innodb_ft_min_token_size"
+    },
+    {
+      "name": "innodb_ft_num_word_optimize",
+      "type": "continuous",
+      "default": 2000.0,
+      "min": 1000.0,
+      "max": 10000.0,
+      "description": "innodb_ft_num_word_optimize"
+    },
+    {
+      "name": "innodb_ft_result_cache_limit",
+      "type": "continuous",
+      "default": 2000000000.0,
+      "min": 1000000.0,
+      "max": 4294967295.0,
+      "description": "innodb_ft_result_cache_limit"
+    },
+    {
+      "name": "innodb_ft_server_stopword_table",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_ft_server_stopword_table"
+    },
+    {
+      "name": "innodb_ft_sort_pll_degree",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 1.0,
+      "max": 16.0,
+      "description": "innodb_ft_sort_pll_degree"
+    },
+    {
+      "name": "innodb_ft_total_cache_size",
+      "type": "continuous",
+      "default": 640000000.0,
+      "min": 32000000.0,
+      "max": 1600000000.0,
+      "description": "innodb_ft_total_cache_size"
+    },
+    {
+      "name": "innodb_ft_user_stopword_table",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_ft_user_stopword_table"
+    },
+    {
+      "name": "innodb_idle_flush_pct",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 0.0,
+      "max": 100.0,
+      "description": "innodb_idle_flush_pct"
+    },
+    {
+      "name": "innodb_io_capacity",
+      "type": "continuous",
+      "default": 200.0,
+      "min": 100.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_io_capacity"
+    },
+    {
+      "name": "innodb_io_capacity_max",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 100.0,
+      "max": 4294967295.0,
+      "description": "innodb_io_capacity_max"
+    },
+    {
+      "name": "innodb_lock_wait_timeout",
+      "type": "continuous",
+      "default": 50.0,
+      "min": 1.0,
+      "max": 1073741824.0,
+      "description": "innodb_lock_wait_timeout"
+    },
+    {
+      "name": "innodb_log_buffer_size",
+      "type": "continuous",
+      "default": 16777216.0,
+      "min": 262144.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_log_buffer_size"
+    },
+    {
+      "name": "innodb_log_checksums",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_log_checksums"
+    },
+    {
+      "name": "innodb_log_compressed_pages",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_log_compressed_pages"
+    },
+    {
+      "name": "innodb_log_file_size",
+      "type": "continuous",
+      "default": 50331648.0,
+      "min": 4194304.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_log_file_size"
+    },
+    {
+      "name": "innodb_log_files_in_group",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 2.0,
+      "max": 100.0,
+      "description": "innodb_log_files_in_group"
+    },
+    {
+      "name": "innodb_log_group_home_dir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_log_group_home_dir"
+    },
+    {
+      "name": "innodb_log_spin_cpu_abs_lwm",
+      "type": "continuous",
+      "default": 80.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "innodb_log_spin_cpu_abs_lwm"
+    },
+    {
+      "name": "innodb_log_spin_cpu_pct_hwm",
+      "type": "continuous",
+      "default": 50.0,
+      "min": 0.0,
+      "max": 100.0,
+      "description": "innodb_log_spin_cpu_pct_hwm"
+    },
+    {
+      "name": "innodb_log_wait_for_flush_spin_hwm",
+      "type": "continuous",
+      "default": 400.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_log_wait_for_flush_spin_hwm"
+    },
+    {
+      "name": "innodb_log_write_ahead_size",
+      "type": "continuous",
+      "default": 8192.0,
+      "min": 512.0,
+      "max": 16384.0,
+      "description": "innodb_log_write_ahead_size"
+    },
+    {
+      "name": "innodb_log_writer_threads",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_log_writer_threads"
+    },
+    {
+      "name": "innodb_lru_scan_depth",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 100.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_lru_scan_depth"
+    },
+    {
+      "name": "innodb_max_dirty_pages_pct",
+      "type": "continuous",
+      "default": 90.0,
+      "min": 0.0,
+      "max": 99.0,
+      "description": "innodb_max_dirty_pages_pct"
+    },
+    {
+      "name": "innodb_max_dirty_pages_pct_lwm",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 99.0,
+      "description": "innodb_max_dirty_pages_pct_lwm"
+    },
+    {
+      "name": "innodb_max_purge_lag",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_max_purge_lag"
+    },
+    {
+      "name": "innodb_max_purge_lag_delay",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 10000000.0,
+      "description": "innodb_max_purge_lag_delay"
+    },
+    {
+      "name": "innodb_max_undo_log_size",
+      "type": "continuous",
+      "default": 1073741824.0,
+      "min": 10485760.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_max_undo_log_size"
+    },
+    {
+      "name": "innodb_monitor_disable",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_monitor_disable"
+    },
+    {
+      "name": "innodb_monitor_enable",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_monitor_enable"
+    },
+    {
+      "name": "innodb_monitor_reset",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_monitor_reset"
+    },
+    {
+      "name": "innodb_monitor_reset_all",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_monitor_reset_all"
+    },
+    {
+      "name": "innodb_numa_interleave",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_numa_interleave"
+    },
+    {
+      "name": "innodb_old_blocks_pct",
+      "type": "continuous",
+      "default": 37.0,
+      "min": 5.0,
+      "max": 95.0,
+      "description": "innodb_old_blocks_pct"
+    },
+    {
+      "name": "innodb_old_blocks_time",
+      "type": "continuous",
+      "default": 1000.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "innodb_old_blocks_time"
+    },
+    {
+      "name": "innodb_online_alter_log_max_size",
+      "type": "continuous",
+      "default": 134217728.0,
+      "min": 65536.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_online_alter_log_max_size"
+    },
+    {
+      "name": "innodb_open_files",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 9.223372036854776e+18,
+      "description": "innodb_open_files"
+    },
+    {
+      "name": "innodb_optimize_fulltext_only",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_optimize_fulltext_only"
+    },
+    {
+      "name": "innodb_page_cleaners",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 64.0,
+      "description": "innodb_page_cleaners"
+    },
+    {
+      "name": "innodb_page_size",
+      "type": "categorical",
+      "default": 16384.0,
+      "min": 4096.0,
+      "max": 65536.0,
+      "description": "innodb_page_size"
+    },
+    {
+      "name": "innodb_parallel_read_threads",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 256.0,
+      "description": "innodb_parallel_read_threads"
+    },
+    {
+      "name": "innodb_print_all_deadlocks",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_print_all_deadlocks"
+    },
+    {
+      "name": "innodb_print_ddl_logs",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_print_ddl_logs"
+    },
+    {
+      "name": "innodb_purge_batch_size",
+      "type": "continuous",
+      "default": 300.0,
+      "min": 1.0,
+      "max": 5000.0,
+      "description": "innodb_purge_batch_size"
+    },
+    {
+      "name": "innodb_purge_rseg_truncate_frequency",
+      "type": "continuous",
+      "default": 128.0,
+      "min": 1.0,
+      "max": 128.0,
+      "description": "innodb_purge_rseg_truncate_frequency"
+    },
+    {
+      "name": "innodb_purge_threads",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 32.0,
+      "description": "innodb_purge_threads"
+    },
+    {
+      "name": "innodb_random_read_ahead",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_random_read_ahead"
+    },
+    {
+      "name": "innodb_read_ahead_threshold",
+      "type": "continuous",
+      "default": 56.0,
+      "min": 0.0,
+      "max": 64.0,
+      "description": "innodb_read_ahead_threshold"
+    },
+    {
+      "name": "innodb_read_io_threads",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 64.0,
+      "description": "innodb_read_io_threads"
+    },
+    {
+      "name": "innodb_read_only",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_read_only"
+    },
+    {
+      "name": "innodb_redo_log_archive_dirs",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_redo_log_archive_dirs"
+    },
+    {
+      "name": "innodb_redo_log_capacity",
+      "type": "continuous",
+      "default": 104857600.0,
+      "min": 8388608.0,
+      "max": 137438953472.0,
+      "description": "innodb_redo_log_capacity"
+    },
+    {
+      "name": "innodb_redo_log_encrypt",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_redo_log_encrypt"
+    },
+    {
+      "name": "innodb_replication_delay",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_replication_delay"
+    },
+    {
+      "name": "innodb_rollback_on_timeout",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_rollback_on_timeout"
+    },
+    {
+      "name": "innodb_rollback_segments",
+      "type": "continuous",
+      "default": 128.0,
+      "min": 1.0,
+      "max": 128.0,
+      "description": "innodb_rollback_segments"
+    },
+    {
+      "name": "innodb_segment_reserve_factor",
+      "type": "continuous",
+      "default": 12.5,
+      "min": 0.0,
+      "max": 40.0,
+      "description": "innodb_segment_reserve_factor"
+    },
+    {
+      "name": "innodb_sort_buffer_size",
+      "type": "continuous",
+      "default": 1048576.0,
+      "min": 65536.0,
+      "max": 67108864.0,
+      "description": "innodb_sort_buffer_size"
+    },
+    {
+      "name": "innodb_spin_wait_delay",
+      "type": "continuous",
+      "default": 6.0,
+      "min": 0.0,
+      "max": 1000.0,
+      "description": "innodb_spin_wait_delay"
+    },
+    {
+      "name": "innodb_spin_wait_pause_multiplier",
+      "type": "continuous",
+      "default": 50.0,
+      "min": 0.0,
+      "max": 100.0,
+      "description": "innodb_spin_wait_pause_multiplier"
+    },
+    {
+      "name": "innodb_stats_auto_recalc",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_stats_auto_recalc"
+    },
+    {
+      "name": "innodb_stats_include_delete_marked",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_stats_include_delete_marked"
+    },
+    {
+      "name": "innodb_stats_method",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_stats_method"
+    },
+    {
+      "name": "innodb_stats_on_metadata",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_stats_on_metadata"
+    },
+    {
+      "name": "innodb_stats_persistent",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_stats_persistent"
+    },
+    {
+      "name": "innodb_stats_persistent_sample_pages",
+      "type": "continuous",
+      "default": 20.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_stats_persistent_sample_pages"
+    },
+    {
+      "name": "innodb_stats_transient_sample_pages",
+      "type": "continuous",
+      "default": 8.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_stats_transient_sample_pages"
+    },
+    {
+      "name": "innodb_status_output",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_status_output"
+    },
+    {
+      "name": "innodb_status_output_locks",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_status_output_locks"
+    },
+    {
+      "name": "innodb_strict_mode",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_strict_mode"
+    },
+    {
+      "name": "innodb_sync_array_size",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 1024.0,
+      "description": "innodb_sync_array_size"
+    },
+    {
+      "name": "innodb_sync_spin_loops",
+      "type": "continuous",
+      "default": 30.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "innodb_sync_spin_loops"
+    },
+    {
+      "name": "innodb_table_locks",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_table_locks"
+    },
+    {
+      "name": "innodb_temp_data_file_path",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_temp_data_file_path"
+    },
+    {
+      "name": "innodb_temp_tablespaces_dir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_temp_tablespaces_dir"
+    },
+    {
+      "name": "innodb_thread_concurrency",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1000.0,
+      "description": "innodb_thread_concurrency"
+    },
+    {
+      "name": "innodb_thread_sleep_delay",
+      "type": "continuous",
+      "default": 10000.0,
+      "min": 0.0,
+      "max": 1000000.0,
+      "description": "innodb_thread_sleep_delay"
+    },
+    {
+      "name": "innodb_tmpdir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_tmpdir"
+    },
+    {
+      "name": "innodb_undo_directory",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_undo_directory"
+    },
+    {
+      "name": "innodb_undo_log_encrypt",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_undo_log_encrypt"
+    },
+    {
+      "name": "innodb_undo_log_truncate",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_undo_log_truncate"
+    },
+    {
+      "name": "innodb_undo_tablespaces",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 2.0,
+      "max": 127.0,
+      "description": "innodb_undo_tablespaces"
+    },
+    {
+      "name": "innodb_use_fdatasync",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_use_fdatasync"
+    },
+    {
+      "name": "innodb_use_native_aio",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_use_native_aio"
+    },
+    {
+      "name": "innodb_validate_tablespace_paths",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "innodb_validate_tablespace_paths"
+    },
+    {
+      "name": "innodb_version",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "innodb_version"
+    },
+    {
+      "name": "innodb_write_io_threads",
+      "type": "continuous",
+      "default": 4.0,
+      "min": 1.0,
+      "max": 64.0,
+      "description": "innodb_write_io_threads"
+    },
+    {
+      "name": "insert_id",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "insert_id"
+    },
+    {
+      "name": "interactive_timeout",
+      "type": "continuous",
+      "default": 28800.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "interactive_timeout"
+    },
+    {
+      "name": "internal_tmp_mem_storage_engine",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "internal_tmp_mem_storage_engine"
+    },
+    {
+      "name": "join_buffer_size",
+      "type": "continuous",
+      "default": 262144.0,
+      "min": 128.0,
+      "max": 1.8446744073709552e+19,
+      "description": "join_buffer_size"
+    },
+    {
+      "name": "keep_files_on_create",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "keep_files_on_create"
+    },
+    {
+      "name": "key_buffer_size",
+      "type": "continuous",
+      "default": 8388608.0,
+      "min": 0.0,
+      "max": 1.8446744073709548e+19,
+      "description": "key_buffer_size"
+    },
+    {
+      "name": "key_cache_age_threshold",
+      "type": "continuous",
+      "default": 300.0,
+      "min": 100.0,
+      "max": 1.8446744073709552e+19,
+      "description": "key_cache_age_threshold"
+    },
+    {
+      "name": "key_cache_block_size",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 512.0,
+      "max": 16384.0,
+      "description": "key_cache_block_size"
+    },
+    {
+      "name": "key_cache_division_limit",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 1.0,
+      "max": 100.0,
+      "description": "key_cache_division_limit"
+    },
+    {
+      "name": "keyring_operations",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "keyring_operations"
+    },
+    {
+      "name": "large_files_support",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "large_files_support"
+    },
+    {
+      "name": "large_page_size",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "large_page_size"
+    },
+    {
+      "name": "large_pages",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "large_pages"
+    },
+    {
+      "name": "last_insert_id",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "last_insert_id"
+    },
+    {
+      "name": "lc_messages",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "lc_messages"
+    },
+    {
+      "name": "lc_messages_dir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "lc_messages_dir"
+    },
+    {
+      "name": "lc_time_names",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "lc_time_names"
+    },
+    {
+      "name": "license",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "license"
+    },
+    {
+      "name": "local_infile",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "local_infile"
+    },
+    {
+      "name": "lock_wait_timeout",
+      "type": "continuous",
+      "default": 31536000.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "lock_wait_timeout"
+    },
+    {
+      "name": "locked_in_memory",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "locked_in_memory"
+    },
+    {
+      "name": "log_bin",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_bin"
+    },
+    {
+      "name": "log_bin_basename",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_bin_basename"
+    },
+    {
+      "name": "log_bin_index",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_bin_index"
+    },
+    {
+      "name": "log_bin_trust_function_creators",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_bin_trust_function_creators"
+    },
+    {
+      "name": "log_bin_use_v1_row_events",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_bin_use_v1_row_events"
+    },
+    {
+      "name": "log_error",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_error"
+    },
+    {
+      "name": "log_error_services",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_error_services"
+    },
+    {
+      "name": "log_error_suppression_list",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_error_suppression_list"
+    },
+    {
+      "name": "log_error_verbosity",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 1.0,
+      "max": 3.0,
+      "description": "log_error_verbosity"
+    },
+    {
+      "name": "log_output",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_output"
+    },
+    {
+      "name": "log_queries_not_using_indexes",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_queries_not_using_indexes"
+    },
+    {
+      "name": "log_raw",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_raw"
+    },
+    {
+      "name": "log_replica_updates",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "log_replica_updates"
+    },
+    {
+      "name": "log_slave_updates",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "log_slave_updates"
+    },
+    {
+      "name": "log_slow_admin_statements",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_slow_admin_statements"
+    },
+    {
+      "name": "log_slow_extra",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_slow_extra"
+    },
+    {
+      "name": "log_slow_replica_statements",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_slow_replica_statements"
+    },
+    {
+      "name": "log_slow_slave_statements",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "log_slow_slave_statements"
+    },
+    {
+      "name": "log_statements_unsafe_for_binlog",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "log_statements_unsafe_for_binlog"
+    },
+    {
+      "name": "log_throttle_queries_not_using_indexes",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "log_throttle_queries_not_using_indexes"
+    },
+    {
+      "name": "log_timestamps",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "log_timestamps"
+    },
+    {
+      "name": "long_query_time",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 4.719230590769955e+18,
+      "description": "long_query_time"
+    },
+    {
+      "name": "low_priority_updates",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "low_priority_updates"
+    },
+    {
+      "name": "lower_case_file_system",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "lower_case_file_system"
+    },
+    {
+      "name": "lower_case_table_names",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 2.0,
+      "description": "lower_case_table_names"
+    },
+    {
+      "name": "mandatory_roles",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mandatory_roles"
+    },
+    {
+      "name": "master_info_repository",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "master_info_repository"
+    },
+    {
+      "name": "master_verify_checksum",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "master_verify_checksum"
+    },
+    {
+      "name": "max_allowed_packet",
+      "type": "continuous",
+      "default": 67108864.0,
+      "min": 1024.0,
+      "max": 1073741824.0,
+      "description": "max_allowed_packet"
+    },
+    {
+      "name": "max_binlog_cache_size",
+      "type": "continuous",
+      "default": 1.8446744073709548e+19,
+      "min": 4096.0,
+      "max": 1.8446744073709548e+19,
+      "description": "max_binlog_cache_size"
+    },
+    {
+      "name": "max_binlog_size",
+      "type": "continuous",
+      "default": 1073741824.0,
+      "min": 4096.0,
+      "max": 1073741824.0,
+      "description": "max_binlog_size"
+    },
+    {
+      "name": "max_binlog_stmt_cache_size",
+      "type": "continuous",
+      "default": 1.8446744073709548e+19,
+      "min": 4096.0,
+      "max": 1.8446744073709548e+19,
+      "description": "max_binlog_stmt_cache_size"
+    },
+    {
+      "name": "max_connect_errors",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "max_connect_errors"
+    },
+    {
+      "name": "max_connections",
+      "type": "continuous",
+      "default": 151.0,
+      "min": 1.0,
+      "max": 100000.0,
+      "description": "max_connections"
+    },
+    {
+      "name": "max_delayed_threads",
+      "type": "continuous",
+      "default": 20.0,
+      "min": 0.0,
+      "max": 16384.0,
+      "description": "max_delayed_threads"
+    },
+    {
+      "name": "max_digest_length",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 0.0,
+      "max": 1048576.0,
+      "description": "max_digest_length"
+    },
+    {
+      "name": "max_error_count",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 0.0,
+      "max": 65535.0,
+      "description": "max_error_count"
+    },
+    {
+      "name": "max_execution_time",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "max_execution_time"
+    },
+    {
+      "name": "max_heap_table_size",
+      "type": "continuous",
+      "default": 16777216.0,
+      "min": 16384.0,
+      "max": 1.8446744073709552e+19,
+      "description": "max_heap_table_size"
+    },
+    {
+      "name": "max_insert_delayed_threads",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 16384.0,
+      "description": "max_insert_delayed_threads"
+    },
+    {
+      "name": "max_join_size",
+      "type": "continuous",
+      "default": 1.8446744073709552e+19,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "max_join_size"
+    },
+    {
+      "name": "max_length_for_sort_data",
+      "type": "continuous",
+      "default": 4096.0,
+      "min": 4.0,
+      "max": 8388608.0,
+      "description": "max_length_for_sort_data"
+    },
+    {
+      "name": "max_points_in_geometry",
+      "type": "continuous",
+      "default": 65536.0,
+      "min": 3.0,
+      "max": 1048576.0,
+      "description": "max_points_in_geometry"
+    },
+    {
+      "name": "max_prepared_stmt_count",
+      "type": "continuous",
+      "default": 16382.0,
+      "min": 0.0,
+      "max": 4194304.0,
+      "description": "max_prepared_stmt_count"
+    },
+    {
+      "name": "max_relay_log_size",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1073741824.0,
+      "description": "max_relay_log_size"
+    },
+    {
+      "name": "max_seeks_for_key",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "max_seeks_for_key"
+    },
+    {
+      "name": "max_sort_length",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 4.0,
+      "max": 8388608.0,
+      "description": "max_sort_length"
+    },
+    {
+      "name": "max_sp_recursion_depth",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 255.0,
+      "description": "max_sp_recursion_depth"
+    },
+    {
+      "name": "max_user_connections",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "max_user_connections"
+    },
+    {
+      "name": "max_write_lock_count",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "max_write_lock_count"
+    },
+    {
+      "name": "min_examined_row_limit",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "min_examined_row_limit"
+    },
+    {
+      "name": "myisam_data_pointer_size",
+      "type": "continuous",
+      "default": 6.0,
+      "min": 2.0,
+      "max": 7.0,
+      "description": "myisam_data_pointer_size"
+    },
+    {
+      "name": "myisam_max_sort_file_size",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 9.223372036854776e+18,
+      "description": "myisam_max_sort_file_size"
+    },
+    {
+      "name": "myisam_mmap_size",
+      "type": "continuous",
+      "default": 7.0,
+      "min": 7.0,
+      "max": 1.8446744073709552e+19,
+      "description": "myisam_mmap_size"
+    },
+    {
+      "name": "myisam_recover_options",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "myisam_recover_options"
+    },
+    {
+      "name": "myisam_sort_buffer_size",
+      "type": "continuous",
+      "default": 8388608.0,
+      "min": 4096.0,
+      "max": 1.8446744073709552e+19,
+      "description": "myisam_sort_buffer_size"
+    },
+    {
+      "name": "myisam_stats_method",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "myisam_stats_method"
+    },
+    {
+      "name": "myisam_use_mmap",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "myisam_use_mmap"
+    },
+    {
+      "name": "mysql_native_password_proxy_users",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "mysql_native_password_proxy_users"
+    },
+    {
+      "name": "mysqlx_bind_address",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_bind_address"
+    },
+    {
+      "name": "mysqlx_compression_algorithms",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_compression_algorithms"
+    },
+    {
+      "name": "mysqlx_connect_timeout",
+      "type": "continuous",
+      "default": 30.0,
+      "min": 1.0,
+      "max": 1000000000.0,
+      "description": "mysqlx_connect_timeout"
+    },
+    {
+      "name": "mysqlx_deflate_default_compression_level",
+      "type": "continuous",
+      "default": 3.0,
+      "min": 1.0,
+      "max": 9.0,
+      "description": "mysqlx_deflate_default_compression_level"
+    },
+    {
+      "name": "mysqlx_deflate_max_client_compression_level",
+      "type": "continuous",
+      "default": 5.0,
+      "min": 1.0,
+      "max": 9.0,
+      "description": "mysqlx_deflate_max_client_compression_level"
+    },
+    {
+      "name": "mysqlx_document_id_unique_prefix",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 65535.0,
+      "description": "mysqlx_document_id_unique_prefix"
+    },
+    {
+      "name": "mysqlx_enable_hello_notice",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "mysqlx_enable_hello_notice"
+    },
+    {
+      "name": "mysqlx_idle_worker_thread_timeout",
+      "type": "continuous",
+      "default": 60.0,
+      "min": 0.0,
+      "max": 3600.0,
+      "description": "mysqlx_idle_worker_thread_timeout"
+    },
+    {
+      "name": "mysqlx_interactive_timeout",
+      "type": "continuous",
+      "default": 28800.0,
+      "min": 1.0,
+      "max": 2147483.0,
+      "description": "mysqlx_interactive_timeout"
+    },
+    {
+      "name": "mysqlx_lz4_default_compression_level",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 0.0,
+      "max": 16.0,
+      "description": "mysqlx_lz4_default_compression_level"
+    },
+    {
+      "name": "mysqlx_lz4_max_client_compression_level",
+      "type": "continuous",
+      "default": 8.0,
+      "min": 0.0,
+      "max": 16.0,
+      "description": "mysqlx_lz4_max_client_compression_level"
+    },
+    {
+      "name": "mysqlx_max_allowed_packet",
+      "type": "continuous",
+      "default": 67108864.0,
+      "min": 512.0,
+      "max": 1073741824.0,
+      "description": "mysqlx_max_allowed_packet"
+    },
+    {
+      "name": "mysqlx_max_connections",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 1.0,
+      "max": 65535.0,
+      "description": "mysqlx_max_connections"
+    },
+    {
+      "name": "mysqlx_min_worker_threads",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 1.0,
+      "max": 100.0,
+      "description": "mysqlx_min_worker_threads"
+    },
+    {
+      "name": "mysqlx_port",
+      "type": "continuous",
+      "default": 33060.0,
+      "min": 1.0,
+      "max": 65535.0,
+      "description": "mysqlx_port"
+    },
+    {
+      "name": "mysqlx_port_open_timeout",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 120.0,
+      "description": "mysqlx_port_open_timeout"
+    },
+    {
+      "name": "mysqlx_read_timeout",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 2147483.0,
+      "description": "mysqlx_read_timeout"
+    },
+    {
+      "name": "mysqlx_socket",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_socket"
+    },
+    {
+      "name": "mysqlx_ssl_ca",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_ssl_ca"
+    },
+    {
+      "name": "mysqlx_ssl_capath",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_ssl_capath"
+    },
+    {
+      "name": "mysqlx_ssl_cert",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_ssl_cert"
+    },
+    {
+      "name": "mysqlx_ssl_cipher",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_ssl_cipher"
+    },
+    {
+      "name": "mysqlx_ssl_crl",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_ssl_crl"
+    },
+    {
+      "name": "mysqlx_ssl_crlpath",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_ssl_crlpath"
+    },
+    {
+      "name": "mysqlx_ssl_key",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "mysqlx_ssl_key"
+    },
+    {
+      "name": "mysqlx_wait_timeout",
+      "type": "continuous",
+      "default": 28800.0,
+      "min": 1.0,
+      "max": 2147483.0,
+      "description": "mysqlx_wait_timeout"
+    },
+    {
+      "name": "mysqlx_write_timeout",
+      "type": "continuous",
+      "default": 60.0,
+      "min": 1.0,
+      "max": 2147483.0,
+      "description": "mysqlx_write_timeout"
+    },
+    {
+      "name": "mysqlx_zstd_default_compression_level",
+      "type": "continuous",
+      "default": 3.0,
+      "min": 4294836224.0,
+      "max": 22.0,
+      "description": "mysqlx_zstd_default_compression_level"
+    },
+    {
+      "name": "mysqlx_zstd_max_client_compression_level",
+      "type": "continuous",
+      "default": 11.0,
+      "min": 4294836224.0,
+      "max": 22.0,
+      "description": "mysqlx_zstd_max_client_compression_level"
+    },
+    {
+      "name": "net_buffer_length",
+      "type": "continuous",
+      "default": 16384.0,
+      "min": 1024.0,
+      "max": 1048576.0,
+      "description": "net_buffer_length"
+    },
+    {
+      "name": "net_read_timeout",
+      "type": "continuous",
+      "default": 30.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "net_read_timeout"
+    },
+    {
+      "name": "net_retry_count",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 1.0,
+      "max": 1.8446744073709552e+19,
+      "description": "net_retry_count"
+    },
+    {
+      "name": "net_write_timeout",
+      "type": "continuous",
+      "default": 60.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "net_write_timeout"
+    },
+    {
+      "name": "new",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "new"
+    },
+    {
+      "name": "ngram_token_size",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 1.0,
+      "max": 10.0,
+      "description": "ngram_token_size"
+    },
+    {
+      "name": "offline_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "offline_mode"
+    },
+    {
+      "name": "old",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "old"
+    },
+    {
+      "name": "old_alter_table",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "old_alter_table"
+    },
+    {
+      "name": "open_files_limit",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "open_files_limit"
+    },
+    {
+      "name": "optimizer_max_subgraph_pairs",
+      "type": "categorical",
+      "default": 0,
+      "min": 1.0,
+      "max": 2147483647.0,
+      "description": "optimizer_max_subgraph_pairs"
+    },
+    {
+      "name": "optimizer_prune_level",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 0.0,
+      "max": 1.0,
+      "description": "optimizer_prune_level"
+    },
+    {
+      "name": "optimizer_search_depth",
+      "type": "continuous",
+      "default": 62.0,
+      "min": 0.0,
+      "max": 62.0,
+      "description": "optimizer_search_depth"
+    },
+    {
+      "name": "optimizer_switch",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "optimizer_switch"
+    },
+    {
+      "name": "optimizer_trace",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "optimizer_trace"
+    },
+    {
+      "name": "optimizer_trace_features",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "optimizer_trace_features"
+    },
+    {
+      "name": "optimizer_trace_limit",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 0.0,
+      "max": 9.223372036854776e+18,
+      "description": "optimizer_trace_limit"
+    },
+    {
+      "name": "optimizer_trace_max_mem_size",
+      "type": "continuous",
+      "default": 1048576.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "optimizer_trace_max_mem_size"
+    },
+    {
+      "name": "optimizer_trace_offset",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -9.223372036854776e+18,
+      "max": 9.223372036854776e+18,
+      "description": "optimizer_trace_offset"
+    },
+    {
+      "name": "original_commit_timestamp",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 3.602879701896397e+16,
+      "description": "original_commit_timestamp"
+    },
+    {
+      "name": "original_server_version",
+      "type": "continuous",
+      "default": 999999.0,
+      "min": 0.0,
+      "max": 999999.0,
+      "description": "original_server_version"
+    },
+    {
+      "name": "parser_max_mem_size",
+      "type": "continuous",
+      "default": 10000000.0,
+      "min": 10000000.0,
+      "max": 1.8446744073709552e+19,
+      "description": "parser_max_mem_size"
+    },
+    {
+      "name": "partial_revokes",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "partial_revokes"
+    },
+    {
+      "name": "password_history",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "password_history"
+    },
+    {
+      "name": "password_require_current",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "password_require_current"
+    },
+    {
+      "name": "password_reuse_interval",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "password_reuse_interval"
+    },
+    {
+      "name": "performance_schema",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "performance_schema"
+    },
+    {
+      "name": "performance_schema_accounts_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_accounts_size"
+    },
+    {
+      "name": "performance_schema_digests_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_digests_size"
+    },
+    {
+      "name": "performance_schema_error_size",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1048576.0,
+      "description": "performance_schema_error_size"
+    },
+    {
+      "name": "performance_schema_events_stages_history_long_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_events_stages_history_long_size"
+    },
+    {
+      "name": "performance_schema_events_stages_history_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1024.0,
+      "description": "performance_schema_events_stages_history_size"
+    },
+    {
+      "name": "performance_schema_events_statements_history_long_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_events_statements_history_long_size"
+    },
+    {
+      "name": "performance_schema_events_statements_history_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1024.0,
+      "description": "performance_schema_events_statements_history_size"
+    },
+    {
+      "name": "performance_schema_events_transactions_history_long_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_events_transactions_history_long_size"
+    },
+    {
+      "name": "performance_schema_events_transactions_history_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1024.0,
+      "description": "performance_schema_events_transactions_history_size"
+    },
+    {
+      "name": "performance_schema_events_waits_history_long_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_events_waits_history_long_size"
+    },
+    {
+      "name": "performance_schema_events_waits_history_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1024.0,
+      "description": "performance_schema_events_waits_history_size"
+    },
+    {
+      "name": "performance_schema_hosts_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_hosts_size"
+    },
+    {
+      "name": "performance_schema_max_cond_classes",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_cond_classes"
+    },
+    {
+      "name": "performance_schema_max_cond_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_cond_instances"
+    },
+    {
+      "name": "performance_schema_max_digest_length",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 0.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_digest_length"
+    },
+    {
+      "name": "performance_schema_max_digest_sample_age",
+      "type": "continuous",
+      "default": 60.0,
+      "min": 0.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_digest_sample_age"
+    },
+    {
+      "name": "performance_schema_max_file_classes",
+      "type": "continuous",
+      "default": 80.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_file_classes"
+    },
+    {
+      "name": "performance_schema_max_file_handles",
+      "type": "continuous",
+      "default": 32768.0,
+      "min": 0.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_file_handles"
+    },
+    {
+      "name": "performance_schema_max_file_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_file_instances"
+    },
+    {
+      "name": "performance_schema_max_index_stat",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_index_stat"
+    },
+    {
+      "name": "performance_schema_max_memory_classes",
+      "type": "continuous",
+      "default": 450.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_memory_classes"
+    },
+    {
+      "name": "performance_schema_max_metadata_locks",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 104857600.0,
+      "description": "performance_schema_max_metadata_locks"
+    },
+    {
+      "name": "performance_schema_max_mutex_classes",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_mutex_classes"
+    },
+    {
+      "name": "performance_schema_max_mutex_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 104857600.0,
+      "description": "performance_schema_max_mutex_instances"
+    },
+    {
+      "name": "performance_schema_max_prepared_statements_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 4194304.0,
+      "description": "performance_schema_max_prepared_statements_instances"
+    },
+    {
+      "name": "performance_schema_max_program_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_program_instances"
+    },
+    {
+      "name": "performance_schema_max_rwlock_classes",
+      "type": "continuous",
+      "default": 60.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_rwlock_classes"
+    },
+    {
+      "name": "performance_schema_max_rwlock_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 104857600.0,
+      "description": "performance_schema_max_rwlock_instances"
+    },
+    {
+      "name": "performance_schema_max_socket_classes",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_socket_classes"
+    },
+    {
+      "name": "performance_schema_max_socket_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_socket_instances"
+    },
+    {
+      "name": "performance_schema_max_sql_text_length",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 0.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_sql_text_length"
+    },
+    {
+      "name": "performance_schema_max_stage_classes",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_stage_classes"
+    },
+    {
+      "name": "performance_schema_max_statement_classes",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 256.0,
+      "description": "performance_schema_max_statement_classes"
+    },
+    {
+      "name": "performance_schema_max_statement_stack",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 1.0,
+      "max": 256.0,
+      "description": "performance_schema_max_statement_stack"
+    },
+    {
+      "name": "performance_schema_max_table_handles",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_table_handles"
+    },
+    {
+      "name": "performance_schema_max_table_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_table_instances"
+    },
+    {
+      "name": "performance_schema_max_table_lock_stat",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_table_lock_stat"
+    },
+    {
+      "name": "performance_schema_max_thread_classes",
+      "type": "continuous",
+      "default": 100.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "performance_schema_max_thread_classes"
+    },
+    {
+      "name": "performance_schema_max_thread_instances",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_max_thread_instances"
+    },
+    {
+      "name": "performance_schema_session_connect_attrs_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_session_connect_attrs_size"
+    },
+    {
+      "name": "performance_schema_setup_actors_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_setup_actors_size"
+    },
+    {
+      "name": "performance_schema_setup_objects_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_setup_objects_size"
+    },
+    {
+      "name": "performance_schema_show_processlist",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "performance_schema_show_processlist"
+    },
+    {
+      "name": "performance_schema_users_size",
+      "type": "continuous",
+      "default": -1.0,
+      "min": -1.0,
+      "max": 1048576.0,
+      "description": "performance_schema_users_size"
+    },
+    {
+      "name": "persist_only_admin_x509_subject",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "persist_only_admin_x509_subject"
+    },
+    {
+      "name": "persist_sensitive_variables_in_plaintext",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "persist_sensitive_variables_in_plaintext"
+    },
+    {
+      "name": "persisted_globals_load",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "persisted_globals_load"
+    },
+    {
+      "name": "pid_file",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "pid_file"
+    },
+    {
+      "name": "plugin_dir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "plugin_dir"
+    },
+    {
+      "name": "port",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 65535.0,
+      "description": "port"
+    },
+    {
+      "name": "preload_buffer_size",
+      "type": "continuous",
+      "default": 32768.0,
+      "min": 1024.0,
+      "max": 1073741824.0,
+      "description": "preload_buffer_size"
+    },
+    {
+      "name": "print_identified_with_as_hex",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "print_identified_with_as_hex"
+    },
+    {
+      "name": "profiling",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "profiling"
+    },
+    {
+      "name": "profiling_history_size",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 100.0,
+      "description": "profiling_history_size"
+    },
+    {
+      "name": "protocol_compression_algorithms",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "protocol_compression_algorithms"
+    },
+    {
+      "name": "protocol_version",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "protocol_version"
+    },
+    {
+      "name": "proxy_user",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "proxy_user"
+    },
+    {
+      "name": "pseudo_replica_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "pseudo_replica_mode"
+    },
+    {
+      "name": "pseudo_slave_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "pseudo_slave_mode"
+    },
+    {
+      "name": "pseudo_thread_id",
+      "type": "continuous",
+      "default": 2147483647.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "pseudo_thread_id"
+    },
+    {
+      "name": "query_alloc_block_size",
+      "type": "continuous",
+      "default": 8192.0,
+      "min": 1024.0,
+      "max": 4294966272.0,
+      "description": "query_alloc_block_size"
+    },
+    {
+      "name": "query_prealloc_size",
+      "type": "continuous",
+      "default": 8192.0,
+      "min": 8192.0,
+      "max": 1.8446744073709552e+19,
+      "description": "query_prealloc_size"
+    },
+    {
+      "name": "rand_seed1",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "rand_seed1"
+    },
+    {
+      "name": "rand_seed2",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "rand_seed2"
+    },
+    {
+      "name": "range_alloc_block_size",
+      "type": "continuous",
+      "default": 4096.0,
+      "min": 4096.0,
+      "max": 4294966272.0,
+      "description": "range_alloc_block_size"
+    },
+    {
+      "name": "range_optimizer_max_mem_size",
+      "type": "continuous",
+      "default": 8388608.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "range_optimizer_max_mem_size"
+    },
+    {
+      "name": "rbr_exec_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "rbr_exec_mode"
+    },
+    {
+      "name": "read_buffer_size",
+      "type": "continuous",
+      "default": 131072.0,
+      "min": 8192.0,
+      "max": 2147479552.0,
+      "description": "read_buffer_size"
+    },
+    {
+      "name": "read_only",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "read_only"
+    },
+    {
+      "name": "read_rnd_buffer_size",
+      "type": "continuous",
+      "default": 262144.0,
+      "min": 1.0,
+      "max": 2147483647.0,
+      "description": "read_rnd_buffer_size"
+    },
+    {
+      "name": "regexp_stack_limit",
+      "type": "continuous",
+      "default": 8000000.0,
+      "min": 0.0,
+      "max": 2147483647.0,
+      "description": "regexp_stack_limit"
+    },
+    {
+      "name": "regexp_time_limit",
+      "type": "continuous",
+      "default": 32.0,
+      "min": 0.0,
+      "max": 2147483647.0,
+      "description": "regexp_time_limit"
+    },
+    {
+      "name": "relay_log",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "relay_log"
+    },
+    {
+      "name": "relay_log_basename",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "relay_log_basename"
+    },
+    {
+      "name": "relay_log_index",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "relay_log_index"
+    },
+    {
+      "name": "relay_log_info_file",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "relay_log_info_file"
+    },
+    {
+      "name": "relay_log_info_repository",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "relay_log_info_repository"
+    },
+    {
+      "name": "relay_log_purge",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "relay_log_purge"
+    },
+    {
+      "name": "relay_log_recovery",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "relay_log_recovery"
+    },
+    {
+      "name": "relay_log_space_limit",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "relay_log_space_limit"
+    },
+    {
+      "name": "replica_allow_batching",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "replica_allow_batching"
+    },
+    {
+      "name": "replica_checkpoint_group",
+      "type": "continuous",
+      "default": 512.0,
+      "min": 32.0,
+      "max": 524280.0,
+      "description": "replica_checkpoint_group"
+    },
+    {
+      "name": "replica_checkpoint_period",
+      "type": "continuous",
+      "default": 300.0,
+      "min": 1.0,
+      "max": 4294967295.0,
+      "description": "replica_checkpoint_period"
+    },
+    {
+      "name": "replica_compressed_protocol",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "replica_compressed_protocol"
+    },
+    {
+      "name": "replica_exec_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "replica_exec_mode"
+    },
+    {
+      "name": "replica_load_tmpdir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "replica_load_tmpdir"
+    },
+    {
+      "name": "replica_max_allowed_packet",
+      "type": "continuous",
+      "default": 1073741824.0,
+      "min": 1024.0,
+      "max": 1073741824.0,
+      "description": "replica_max_allowed_packet"
+    },
+    {
+      "name": "replica_net_timeout",
+      "type": "continuous",
+      "default": 60.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "replica_net_timeout"
+    },
+    {
+      "name": "replica_parallel_type",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "replica_parallel_type"
+    },
+    {
+      "name": "replica_parallel_workers",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "replica_parallel_workers"
+    },
+    {
+      "name": "replica_pending_jobs_size_max",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 1024.0,
+      "max": 1.8446744073709552e+19,
+      "description": "replica_pending_jobs_size_max"
+    },
+    {
+      "name": "replica_preserve_commit_order",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "replica_preserve_commit_order"
+    },
+    {
+      "name": "replica_skip_errors",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "replica_skip_errors"
+    },
+    {
+      "name": "replica_sql_verify_checksum",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "replica_sql_verify_checksum"
+    },
+    {
+      "name": "replica_transaction_retries",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "replica_transaction_retries"
+    },
+    {
+      "name": "replica_type_conversions",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "replica_type_conversions"
+    },
+    {
+      "name": "replication_optimize_for_static_plugin_config",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "replication_optimize_for_static_plugin_config"
+    },
+    {
+      "name": "replication_sender_observe_commit_only",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "replication_sender_observe_commit_only"
+    },
+    {
+      "name": "report_host",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "report_host"
+    },
+    {
+      "name": "report_password",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "report_password"
+    },
+    {
+      "name": "report_port",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 65535.0,
+      "description": "report_port"
+    },
+    {
+      "name": "report_user",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "report_user"
+    },
+    {
+      "name": "require_row_format",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "require_row_format"
+    },
+    {
+      "name": "require_secure_transport",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "require_secure_transport"
+    },
+    {
+      "name": "resultset_metadata",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "resultset_metadata"
+    },
+    {
+      "name": "rpl_read_size",
+      "type": "continuous",
+      "default": 8192.0,
+      "min": 8192.0,
+      "max": 1.8446744073709548e+19,
+      "description": "rpl_read_size"
+    },
+    {
+      "name": "rpl_stop_replica_timeout",
+      "type": "continuous",
+      "default": 31536000.0,
+      "min": 2.0,
+      "max": 31536000.0,
+      "description": "rpl_stop_replica_timeout"
+    },
+    {
+      "name": "rpl_stop_slave_timeout",
+      "type": "continuous",
+      "default": 31536000.0,
+      "min": 2.0,
+      "max": 31536000.0,
+      "description": "rpl_stop_slave_timeout"
+    },
+    {
+      "name": "schema_definition_cache",
+      "type": "continuous",
+      "default": 256.0,
+      "min": 256.0,
+      "max": 524288.0,
+      "description": "schema_definition_cache"
+    },
+    {
+      "name": "secondary_engine_cost_threshold",
+      "type": "continuous",
+      "default": 100000.0,
+      "min": 0.0,
+      "max": 9.218868437227405e+18,
+      "description": "secondary_engine_cost_threshold"
+    },
+    {
+      "name": "secure_file_priv",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "secure_file_priv"
+    },
+    {
+      "name": "select_into_buffer_size",
+      "type": "continuous",
+      "default": 131072.0,
+      "min": 8192.0,
+      "max": 2147479552.0,
+      "description": "select_into_buffer_size"
+    },
+    {
+      "name": "select_into_disk_sync",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "select_into_disk_sync"
+    },
+    {
+      "name": "select_into_disk_sync_delay",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 31536000.0,
+      "description": "select_into_disk_sync_delay"
+    },
+    {
+      "name": "server_id",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "server_id"
+    },
+    {
+      "name": "server_id_bits",
+      "type": "continuous",
+      "default": 32.0,
+      "min": 0.0,
+      "max": 32.0,
+      "description": "server_id_bits"
+    },
+    {
+      "name": "server_uuid",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "server_uuid"
+    },
+    {
+      "name": "session_track_gtids",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "session_track_gtids"
+    },
+    {
+      "name": "session_track_schema",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "session_track_schema"
+    },
+    {
+      "name": "session_track_state_change",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "session_track_state_change"
+    },
+    {
+      "name": "session_track_system_variables",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "session_track_system_variables"
+    },
+    {
+      "name": "session_track_transaction_info",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "session_track_transaction_info"
+    },
+    {
+      "name": "sha256_password_auto_generate_rsa_keys",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "sha256_password_auto_generate_rsa_keys"
+    },
+    {
+      "name": "sha256_password_private_key_path",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "sha256_password_private_key_path"
+    },
+    {
+      "name": "sha256_password_proxy_users",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sha256_password_proxy_users"
+    },
+    {
+      "name": "sha256_password_public_key_path",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "sha256_password_public_key_path"
+    },
+    {
+      "name": "show_create_table_skip_secondary_engine",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "show_create_table_skip_secondary_engine"
+    },
+    {
+      "name": "show_create_table_verbosity",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "show_create_table_verbosity"
+    },
+    {
+      "name": "show_gipk_in_create_table_and_information_schema",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "show_gipk_in_create_table_and_information_schema"
+    },
+    {
+      "name": "show_old_temporals",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "show_old_temporals"
+    },
+    {
+      "name": "skip_external_locking",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "skip_external_locking"
+    },
+    {
+      "name": "skip_name_resolve",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "skip_name_resolve"
+    },
+    {
+      "name": "skip_networking",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "skip_networking"
+    },
+    {
+      "name": "skip_replica_start",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "skip_replica_start"
+    },
+    {
+      "name": "skip_show_database",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "skip_show_database"
+    },
+    {
+      "name": "skip_slave_start",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "skip_slave_start"
+    },
+    {
+      "name": "slave_allow_batching",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "slave_allow_batching"
+    },
+    {
+      "name": "slave_checkpoint_group",
+      "type": "continuous",
+      "default": 512.0,
+      "min": 32.0,
+      "max": 524280.0,
+      "description": "slave_checkpoint_group"
+    },
+    {
+      "name": "slave_checkpoint_period",
+      "type": "continuous",
+      "default": 300.0,
+      "min": 1.0,
+      "max": 4294967295.0,
+      "description": "slave_checkpoint_period"
+    },
+    {
+      "name": "slave_compressed_protocol",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "slave_compressed_protocol"
+    },
+    {
+      "name": "slave_exec_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "slave_exec_mode"
+    },
+    {
+      "name": "slave_load_tmpdir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "slave_load_tmpdir"
+    },
+    {
+      "name": "slave_max_allowed_packet",
+      "type": "continuous",
+      "default": 1073741824.0,
+      "min": 1024.0,
+      "max": 1073741824.0,
+      "description": "slave_max_allowed_packet"
+    },
+    {
+      "name": "slave_net_timeout",
+      "type": "continuous",
+      "default": 60.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "slave_net_timeout"
+    },
+    {
+      "name": "slave_parallel_type",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "slave_parallel_type"
+    },
+    {
+      "name": "slave_parallel_workers",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1024.0,
+      "description": "slave_parallel_workers"
+    },
+    {
+      "name": "slave_pending_jobs_size_max",
+      "type": "continuous",
+      "default": 1024.0,
+      "min": 1024.0,
+      "max": 1.8446744073709552e+19,
+      "description": "slave_pending_jobs_size_max"
+    },
+    {
+      "name": "slave_preserve_commit_order",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "slave_preserve_commit_order"
+    },
+    {
+      "name": "slave_rows_search_algorithms",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "slave_rows_search_algorithms"
+    },
+    {
+      "name": "slave_skip_errors",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "slave_skip_errors"
+    },
+    {
+      "name": "slave_sql_verify_checksum",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "slave_sql_verify_checksum"
+    },
+    {
+      "name": "slave_transaction_retries",
+      "type": "continuous",
+      "default": 10.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "slave_transaction_retries"
+    },
+    {
+      "name": "slave_type_conversions",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "slave_type_conversions"
+    },
+    {
+      "name": "slow_launch_time",
+      "type": "continuous",
+      "default": 2.0,
+      "min": 0.0,
+      "max": 31536000.0,
+      "description": "slow_launch_time"
+    },
+    {
+      "name": "slow_query_log",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "slow_query_log"
+    },
+    {
+      "name": "slow_query_log_file",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "slow_query_log_file"
+    },
+    {
+      "name": "socket",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "socket"
+    },
+    {
+      "name": "sort_buffer_size",
+      "type": "continuous",
+      "default": 262144.0,
+      "min": 32768.0,
+      "max": 1.8446744073709552e+19,
+      "description": "sort_buffer_size"
+    },
+    {
+      "name": "source_verify_checksum",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "source_verify_checksum"
+    },
+    {
+      "name": "sql_auto_is_null",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sql_auto_is_null"
+    },
+    {
+      "name": "sql_big_selects",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "sql_big_selects"
+    },
+    {
+      "name": "sql_buffer_result",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sql_buffer_result"
+    },
+    {
+      "name": "sql_generate_invisible_primary_key",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sql_generate_invisible_primary_key"
+    },
+    {
+      "name": "sql_log_bin",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "sql_log_bin"
+    },
+    {
+      "name": "sql_log_off",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sql_log_off"
+    },
+    {
+      "name": "sql_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "sql_mode"
+    },
+    {
+      "name": "sql_notes",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "sql_notes"
+    },
+    {
+      "name": "sql_quote_show_create",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "sql_quote_show_create"
+    },
+    {
+      "name": "sql_replica_skip_counter",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "sql_replica_skip_counter"
+    },
+    {
+      "name": "sql_require_primary_key",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sql_require_primary_key"
+    },
+    {
+      "name": "sql_safe_updates",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sql_safe_updates"
+    },
+    {
+      "name": "sql_select_limit",
+      "type": "continuous",
+      "default": 1.8446744073709552e+19,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "sql_select_limit"
+    },
+    {
+      "name": "sql_slave_skip_counter",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "sql_slave_skip_counter"
+    },
+    {
+      "name": "sql_warnings",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "sql_warnings"
+    },
+    {
+      "name": "ssl_ca",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_ca"
+    },
+    {
+      "name": "ssl_capath",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_capath"
+    },
+    {
+      "name": "ssl_cert",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_cert"
+    },
+    {
+      "name": "ssl_cipher",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_cipher"
+    },
+    {
+      "name": "ssl_crl",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_crl"
+    },
+    {
+      "name": "ssl_crlpath",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_crlpath"
+    },
+    {
+      "name": "ssl_fips_mode",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_fips_mode"
+    },
+    {
+      "name": "ssl_key",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "ssl_key"
+    },
+    {
+      "name": "ssl_session_cache_mode",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "ssl_session_cache_mode"
+    },
+    {
+      "name": "ssl_session_cache_timeout",
+      "type": "continuous",
+      "default": 300.0,
+      "min": 0.0,
+      "max": 84600.0,
+      "description": "ssl_session_cache_timeout"
+    },
+    {
+      "name": "stored_program_cache",
+      "type": "continuous",
+      "default": 256.0,
+      "min": 16.0,
+      "max": 524288.0,
+      "description": "stored_program_cache"
+    },
+    {
+      "name": "stored_program_definition_cache",
+      "type": "continuous",
+      "default": 256.0,
+      "min": 256.0,
+      "max": 524288.0,
+      "description": "stored_program_definition_cache"
+    },
+    {
+      "name": "super_read_only",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "super_read_only"
+    },
+    {
+      "name": "sync_binlog",
+      "type": "continuous",
+      "default": 1.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "sync_binlog"
+    },
+    {
+      "name": "sync_master_info",
+      "type": "continuous",
+      "default": 10000.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "sync_master_info"
+    },
+    {
+      "name": "sync_relay_log",
+      "type": "continuous",
+      "default": 10000.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "sync_relay_log"
+    },
+    {
+      "name": "sync_relay_log_info",
+      "type": "continuous",
+      "default": 10000.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "sync_relay_log_info"
+    },
+    {
+      "name": "sync_source_info",
+      "type": "continuous",
+      "default": 10000.0,
+      "min": 0.0,
+      "max": 4294967295.0,
+      "description": "sync_source_info"
+    },
+    {
+      "name": "system_time_zone",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "system_time_zone"
+    },
+    {
+      "name": "table_definition_cache",
+      "type": "continuous",
+      "default": 400.0,
+      "min": 400.0,
+      "max": 524288.0,
+      "description": "table_definition_cache"
+    },
+    {
+      "name": "table_encryption_privilege_check",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "table_encryption_privilege_check"
+    },
+    {
+      "name": "table_open_cache",
+      "type": "continuous",
+      "default": 4000.0,
+      "min": 1.0,
+      "max": 524288.0,
+      "description": "table_open_cache"
+    },
+    {
+      "name": "table_open_cache_instances",
+      "type": "continuous",
+      "default": 16.0,
+      "min": 1.0,
+      "max": 64.0,
+      "description": "table_open_cache_instances"
+    },
+    {
+      "name": "tablespace_definition_cache",
+      "type": "continuous",
+      "default": 256.0,
+      "min": 256.0,
+      "max": 524288.0,
+      "description": "tablespace_definition_cache"
+    },
+    {
+      "name": "temptable_max_mmap",
+      "type": "continuous",
+      "default": 1073741824.0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "temptable_max_mmap"
+    },
+    {
+      "name": "temptable_max_ram",
+      "type": "continuous",
+      "default": 1073741824.0,
+      "min": 2097152.0,
+      "max": 1.8446744073709552e+19,
+      "description": "temptable_max_ram"
+    },
+    {
+      "name": "temptable_use_mmap",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "temptable_use_mmap"
+    },
+    {
+      "name": "terminology_use_previous",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "terminology_use_previous"
+    },
+    {
+      "name": "thread_cache_size",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 16384.0,
+      "description": "thread_cache_size"
+    },
+    {
+      "name": "thread_handling",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "thread_handling"
+    },
+    {
+      "name": "thread_stack",
+      "type": "continuous",
+      "default": 131072.0,
+      "min": 131072.0,
+      "max": 1.8446744073709552e+19,
+      "description": "thread_stack"
+    },
+    {
+      "name": "time_zone",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "time_zone"
+    },
+    {
+      "name": "timestamp",
+      "type": "continuous",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "timestamp"
+    },
+    {
+      "name": "tls_ciphersuites",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "tls_ciphersuites"
+    },
+    {
+      "name": "tls_version",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "tls_version"
+    },
+    {
+      "name": "tmp_table_size",
+      "type": "continuous",
+      "default": 16777216.0,
+      "min": 1024.0,
+      "max": 1.8446744073709552e+19,
+      "description": "tmp_table_size"
+    },
+    {
+      "name": "tmpdir",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "tmpdir"
+    },
+    {
+      "name": "transaction_alloc_block_size",
+      "type": "continuous",
+      "default": 8192.0,
+      "min": 1024.0,
+      "max": 131072.0,
+      "description": "transaction_alloc_block_size"
+    },
+    {
+      "name": "transaction_allow_batching",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "transaction_allow_batching"
+    },
+    {
+      "name": "transaction_isolation",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "transaction_isolation"
+    },
+    {
+      "name": "transaction_prealloc_size",
+      "type": "continuous",
+      "default": 4096.0,
+      "min": 1024.0,
+      "max": 131072.0,
+      "description": "transaction_prealloc_size"
+    },
+    {
+      "name": "transaction_read_only",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "transaction_read_only"
+    },
+    {
+      "name": "transaction_write_set_extraction",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "transaction_write_set_extraction"
+    },
+    {
+      "name": "unique_checks",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "unique_checks"
+    },
+    {
+      "name": "updatable_views_with_limit",
+      "type": "categorical",
+      "default": 0,
+      "min": 0,
+      "max": 1,
+      "description": "updatable_views_with_limit"
+    },
+    {
+      "name": "use_secondary_engine",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "use_secondary_engine"
+    },
+    {
+      "name": "version",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "version"
+    },
+    {
+      "name": "version_comment",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "version_comment"
+    },
+    {
+      "name": "version_compile_machine",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "version_compile_machine"
+    },
+    {
+      "name": "version_compile_os",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "version_compile_os"
+    },
+    {
+      "name": "version_compile_zlib",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "description": "version_compile_zlib"
+    },
+    {
+      "name": "wait_timeout",
+      "type": "continuous",
+      "default": 28800.0,
+      "min": 1.0,
+      "max": 31536000.0,
+      "description": "wait_timeout"
+    },
+    {
+      "name": "warning_count",
+      "type": "categorical",
+      "default": 0,
+      "min": 0.0,
+      "max": 1.8446744073709552e+19,
+      "description": "warning_count"
+    },
+    {
+      "name": "windowing_use_high_precision",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "windowing_use_high_precision"
+    },
+    {
+      "name": "xa_detach_on_prepare",
+      "type": "categorical",
+      "default": 1,
+      "min": 0,
+      "max": 1,
+      "description": "xa_detach_on_prepare"
+    }
+  ]
+}

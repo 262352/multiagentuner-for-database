@@ -1,0 +1,26 @@
+{
+ "Start timestamp (milliseconds)": 1782197818725,
+ "Current Timestamp (milliseconds)": 1782197849379,
+ "Elapsed Time (nanoseconds)": 30000067999,
+ "DBMS Type": "MYSQL",
+ "DBMS Version": "8.0.42-0ubuntu0.20.04.1",
+ "Benchmark Type": "ycsb",
+ "Final State": "EXIT",
+ "Measured Requests": 1508,
+ "isolation": "TRANSACTION_SERIALIZABLE",
+ "scalefactor": "1",
+ "terminals": "1",
+ "Latency Distribution": {
+  "95th Percentile Latency (microseconds)": 96575,
+  "Maximum Latency (microseconds)": 1207929,
+  "Median Latency (microseconds)": 762,
+  "Minimum Latency (microseconds)": 282,
+  "25th Percentile Latency (microseconds)": 542,
+  "90th Percentile Latency (microseconds)": 56567,
+  "99th Percentile Latency (microseconds)": 475690,
+  "75th Percentile Latency (microseconds)": 1351,
+  "Average Latency (microseconds)": 19813
+ },
+ "Throughput (requests/second)": 50.266552730822696,
+ "Goodput (requests/second)": 50.29988598860175
+}

@@ -1,0 +1,28 @@
+{
+  "knobs": [
+    {"name": "innodb_buffer_pool_size", "type": "int", "min": 5242880, "max": 34359738368, "default": 134217728, "group": "memory", "dynamic": false},
+    {"name": "innodb_log_buffer_size", "type": "int", "min": 1048576, "max": 4294967295, "default": 16777216, "group": "memory", "dynamic": false},
+    {"name": "tmp_table_size", "type": "int", "min": 1024, "max": 18446744073709551615, "default": 16777216, "group": "memory", "dynamic": true},
+    {"name": "max_heap_table_size", "type": "int", "min": 16384, "max": 18446744073709551615, "default": 16777216, "group": "memory", "dynamic": true},
+    {"name": "sort_buffer_size", "type": "int", "min": 32768, "max": 18446744073709551615, "default": 262144, "group": "memory", "dynamic": true},
+    {"name": "join_buffer_size", "type": "int", "min": 128, "max": 18446744073709551615, "default": 262144, "group": "memory", "dynamic": true},
+    {"name": "read_buffer_size", "type": "int", "min": 8200, "max": 2147479552, "default": 131072, "group": "memory", "dynamic": true},
+    {"name": "innodb_io_capacity", "type": "int", "min": 100, "max": 18446744073709551615, "default": 200, "group": "io", "dynamic": true},
+    {"name": "innodb_io_capacity_max", "type": "int", "min": 100, "max": 18446744073709551615, "default": 2000, "group": "io", "dynamic": true},
+    {"name": "innodb_flush_log_at_trx_commit", "type": "int", "min": 0, "max": 2, "default": 1, "group": "io", "dynamic": true},
+    {"name": "innodb_log_file_size", "type": "int", "min": 4194304, "max": 549755813888, "default": 50331648, "group": "io", "dynamic": false},
+    {"name": "sync_binlog", "type": "int", "min": 0, "max": 4294967295, "default": 1, "group": "io", "dynamic": true},
+    {"name": "innodb_thread_concurrency", "type": "int", "min": 0, "max": 1000, "default": 0, "group": "lock", "dynamic": true},
+    {"name": "max_connections", "type": "int", "min": 1, "max": 100000, "default": 151, "group": "lock", "dynamic": true},
+    {"name": "innodb_lock_wait_timeout", "type": "int", "min": 1, "max": 1073741824, "default": 50, "group": "lock", "dynamic": true},
+    {"name": "thread_cache_size", "type": "int", "min": 0, "max": 16384, "default": 9, "group": "lock", "dynamic": true},
+    {"name": "innodb_purge_threads", "type": "int", "min": 1, "max": 32, "default": 4, "group": "lock", "dynamic": false},
+    {"name": "innodb_read_io_threads", "type": "int", "min": 1, "max": 64, "default": 4, "group": "lock", "dynamic": false},
+    {"name": "innodb_write_io_threads", "type": "int", "min": 1, "max": 64, "default": 4, "group": "lock", "dynamic": false},
+    {"name": "optimizer_search_depth", "type": "int", "min": 0, "max": 62, "default": 62, "group": "query", "dynamic": true},
+    {"name": "eq_range_index_dive_limit", "type": "int", "min": 0, "max": 4294967295, "default": 200, "group": "query", "dynamic": true},
+    {"name": "range_optimizer_max_mem_size", "type": "int", "min": 0, "max": 268435456, "default": 8388608, "group": "query", "dynamic": true},
+    {"name": "table_open_cache", "type": "int", "min": 1, "max": 524288, "default": 4000, "group": "query", "dynamic": true},
+    {"name": "table_definition_cache", "type": "int", "min": 400, "max": 524288, "default": 2000, "group": "query", "dynamic": true}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "innodb_buffer_pool_size": 96636764160,
+  "innodb_log_buffer_size": 67108864,
+  "tmp_table_size": 67108864,
+  "max_heap_table_size": 67108864,
+  "sort_buffer_size": 2097152,
+  "join_buffer_size": 1048576,
+  "innodb_io_capacity": 1700,
+  "innodb_flush_log_at_trx_commit": 1,
+  "innodb_log_file_size": 3758096384,
+  "innodb_read_io_threads": 12,
+  "innodb_write_io_threads": 6,
+  "innodb_thread_concurrency": 40,
+  "max_connections": 350,
+  "table_open_cache": 14000
+}

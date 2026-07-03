@@ -1,0 +1,7 @@
+Time (seconds),Throughput (requests/second),Average Latency (millisecond),Minimum Latency (millisecond),25th Percentile Latency (millisecond),Median Latency (millisecond),75th Percentile Latency (millisecond),90th Percentile Latency (millisecond),95th Percentile Latency (millisecond),99th Percentile Latency (millisecond),Maximum Latency (millisecond),tp (req/s) scaled
+0,2.200,119.000,0.841,1.097,1.244,1.746,89.868,1207.929,1207.929,1207.929,0.008
+5,7.800,14.433,0.597,0.772,0.886,1.082,83.842,92.340,101.082,101.082,0.069
+10,5.800,73.802,0.663,0.812,0.921,79.992,287.098,529.995,613.693,613.693,0.014
+15,8.400,16.546,0.459,0.696,0.820,0.889,88.689,99.885,109.626,109.626,0.060
+20,5.000,15.247,0.504,0.602,0.640,0.835,88.631,98.316,102.150,102.150,0.066
+25,4.600,67.256,0.544,0.684,0.749,1.033,339.599,408.038,610.147,610.147,0.015
